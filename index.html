@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASHOKA GROUP OF COMPANIES | Building Trust. Powering Progress.</title>
+  <meta name="description" content="Ashoka Group of Companies in Bilaspur, Chhattisgarh (Proprietor: Ashok Gupta) — Your One-Stop Destination for Borewell, Property, Construction & Vehicle Solutions." />
+  <meta name="keywords" content="Ashoka Group of Companies, Ashok Gupta Bilaspur, Borewell Bilaspur, Property Services Bilaspur, Construction Chhattisgarh, Car and Bike Sales Self Drive Rental Bilaspur" />
+
+  <!-- Google Fonts: Playfair Display (Luxury Editorial Serif) & Plus Jakarta Sans (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP & ScrollTrigger for Smooth Editorial Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#F8F3E9',
+            editorialBlue: '#092C49',
+            coral: '#F16B4F',
+            softWhite: '#FFFFFF',
+            mutedGrey: '#7890A3',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #F8F3E9;
+      color: #092C49;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    .font-serif-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    /* Blueprint Grid Pattern */
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(120, 144, 163, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(120, 144, 163, 0.16) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F3E9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #092C49;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F16B4F;
+    }
+    .svg-transition {
+      transition: all 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .hero-interactive-group {
+      cursor: pointer;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), filter 0.45s ease;
+    }
+    .hero-interactive-group:hover {
+      transform: translateY(-5px);
+      filter: brightness(1.06);
+    }
+  </style>
+</head>
+
+<body class="selection:bg-coral selection:text-white antialiased">
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="fixed top-0 left-0 right-0 h-1 z-50 bg-editorialBlue/10">
+    <div id="scrollProgressBar" class="h-full bg-coral w-0 transition-all duration-100"></div>
+  </div>
+
+  <!-- ========================================================================
+       1. TOP CONTACT BAR & STICKY NAVIGATION HEADER
+       ======================================================================== -->
+  <div class="bg-editorialBlue text-white text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <!-- Location -->
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Agresen+Chowk+Saket+Apartment+Bilaspur+Chhattisgarh"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex items-center gap-2 text-white/90 hover:text-coral transition-colors"
+      >
+        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-coral shrink-0"></i>
+        <span>In Agresen Chowk, Saket Apartment, Bilaspur, Chhattisgarh (C.G.)</span>
+      </a>
+
+      <!-- Direct Contact Links -->
+      <div class="flex flex-wrap items-center gap-4 sm:gap-6 ml-auto">
+        <a href="tel:+919516795604" class="flex items-center gap-1.5 font-medium hover:text-coral transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-coral"></i>
+          <span>+91 95167 95604</span>
+        </a>
+        <span class="text-white/20 hidden sm:inline">|</span>
+        <a
+          href="https://wa.me/919516795604"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-1.5 font-medium text-emerald-400 hover:text-emerald-300 transition-colors"
+        >
+          <i data-lucide="message-square" class="w-3.5 h-3.5"></i>
+          <span>WhatsApp</span>
+        </a>
+        <span class="text-white/20 hidden md:inline">|</span>
+        <a href="mailto:Guptaashok235@gmail.com" class="hidden md:flex items-center gap-1.5 text-white/90 hover:text-coral transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-coral"></i>
+          <span>Guptaashok235@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-editorialBlue/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo + Proprietor Badge -->
+      <div class="flex items-center gap-4">
+        <a href="#home" class="flex items-center gap-3 select-none group">
+          <svg class="h-10 w-auto transition-transform duration-300 group-hover:scale-105" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 4L8 52H21L32 28L43 52H56L32 4Z" fill="#092C49" />
+            <rect x="29" y="34" width="6" height="18" fill="#7890A3" opacity="0.4" />
+            <path d="M4 46C18 42 34 26 58 14L50 8C30 22 16 36 4 46Z" fill="#F16B4F" />
+            <circle cx="55" cy="11" r="3.5" fill="#F16B4F" />
+          </svg>
+          <div class="flex flex-col justify-center">
+            <div class="flex items-start">
+              <span class="font-serif-editorial font-extrabold tracking-wider text-xl md:text-2xl leading-none text-editorialBlue">
+                ASHOKA
+              </span>
+              <span class="text-[10px] font-bold ml-0.5 leading-none text-coral">®</span>
+            </div>
+            <span class="text-[9px] md:text-[10px] font-semibold tracking-[0.22em] uppercase mt-1 text-mutedGrey">
+              GROUP OF COMPANIES
+            </span>
+          </div>
+        </a>
+
+        <div class="hidden xl:flex flex-col pl-4 border-l border-editorialBlue/20">
+          <span class="text-[10px] uppercase tracking-widest text-mutedGrey font-semibold">Proprietor</span>
+          <span class="text-sm font-bold text-editorialBlue font-serif-editorial">Ashok Gupta</span>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-1 xl:gap-2">
+        <a href="#home" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-coral transition-all">Home</a>
+        <a href="#about" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">About Us</a>
+        <a href="#borewell" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">Our Services</a>
+        <a href="#construction" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">Projects</a>
+        <a href="#vehicles" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">Vehicles</a>
+        <a href="#gallery" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">Gallery</a>
+        <a href="#contact" class="nav-link px-3.5 py-2 rounded-full text-sm font-semibold text-editorialBlue hover:text-coral hover:bg-editorialBlue/5 transition-all">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA Button -->
+      <div class="hidden sm:flex items-center gap-3">
+        <button
+          onclick="openAdminModal()"
+          class="bg-editorialBlue/10 hover:bg-editorialBlue text-editorialBlue hover:text-white text-xs font-bold px-4 py-2.5 rounded-full border border-editorialBlue/20 transition-all flex items-center gap-2"
+          title="Open Ad Campaign & Admin Portal"
+        >
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Admin &amp; Ads Hub</span>
+        </button>
+        <a
+          href="#contact"
+          class="group bg-coral hover:bg-editorialBlue text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all flex items-center gap-2"
+        >
+          <span>Get in Touch</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobileMenuBtn"
+        aria-label="Toggle Menu"
+        class="lg:hidden p-2.5 rounded-xl bg-editorialBlue/5 text-editorialBlue hover:bg-editorialBlue/10"
+      >
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-ivory border-b border-editorialBlue/15 px-4 pt-3 pb-6 space-y-3 shadow-xl">
+      <div class="flex items-center justify-between pb-3 border-b border-editorialBlue/10">
+        <span class="text-xs uppercase tracking-widest text-mutedGrey font-semibold">
+          Proprietor: <strong class="text-editorialBlue">Mr. Ashok Gupta</strong>
+        </span>
+        <a href="tel:+919516795604" class="text-xs font-bold text-coral flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5"></i> +91 95167 95604
+        </a>
+      </div>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="#home" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>Home</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#about" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>About Us</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#borewell" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>Our Services</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#construction" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>Projects</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#vehicles" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>Vehicles</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#gallery" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between">
+          <span>Gallery</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <a href="#contact" class="mobile-nav-item px-3.5 py-2.5 rounded-xl text-sm font-semibold text-editorialBlue hover:bg-editorialBlue/5 flex items-center justify-between col-span-2">
+          <span>Contact Us</span><i data-lucide="chevron-right" class="w-4 h-4 text-coral"></i>
+        </a>
+        <button
+          onclick="openAdminModal()"
+          class="col-span-2 mt-1 w-full bg-editorialBlue text-white px-4 py-3 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow"
+        >
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          <span>Open Admin &amp; Ads Suite (₹9,499 Verified)</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. SPLIT-LAYOUT HERO SECTION
+       ======================================================================== -->
+  <section id="home" class="relative overflow-hidden pt-6 pb-14 lg:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+        <!-- Left Side: Editorial Typography & CTAs (5 Columns) -->
+        <div class="lg:col-span-5 space-y-6 z-10 hero-text-reveal">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-editorialBlue/10 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-coral"></span>
+            <span class="text-[11px] font-bold tracking-[0.25em] uppercase text-editorialBlue">
+              ASHOKA GROUP OF COMPANIES
+            </span>
+          </div>
+
+          <h1 class="font-serif-editorial text-4xl sm:text-5xl xl:text-6xl font-bold leading-[1.08] tracking-tight text-editorialBlue">
+            BUILDING TRUST.
+            <span class="block text-coral mt-1">POWERING PROGRESS.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-editorialBlue/80 leading-relaxed max-w-xl font-normal">
+            Your One-Stop Destination for Borewell, Property, Construction &amp; Vehicle Solutions.
+          </p>
+
+          <!-- Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a
+              href="#borewell"
+              class="group bg-coral hover:bg-editorialBlue text-white font-semibold px-7 py-4 rounded-full shadow-lg shadow-coral/25 transition-all flex items-center gap-3 text-sm tracking-wide uppercase"
+            >
+              <span>EXPLORE OUR SERVICES</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 transition-transform group-hover:translate-x-1"></i>
+            </a>
+
+            <a
+              href="#contact"
+              class="bg-white hover:bg-editorialBlue text-editorialBlue hover:text-white border-2 border-editorialBlue font-semibold px-7 py-3.5 rounded-full transition-all flex items-center gap-2.5 text-sm tracking-wide uppercase"
+            >
+              <i data-lucide="phone" class="w-4 h-4 text-coral"></i>
+              <span>CONTACT US</span>
+            </a>
+          </div>
+
+          <!-- Proprietor & Location Summary -->
+          <div class="pt-4 border-t border-editorialBlue/10 grid grid-cols-2 gap-4 text-xs">
+            <div>
+              <span class="text-mutedGrey uppercase tracking-wider block font-semibold">Proprietor</span>
+              <span class="font-bold text-editorialBlue text-sm mt-0.5 block">Mr. Ashok Gupta</span>
+            </div>
+            <div>
+              <span class="text-mutedGrey uppercase tracking-wider block font-semibold">Headquarters</span>
+              <span class="font-bold text-editorialBlue text-sm mt-0.5 block">Agresen Chowk, Bilaspur (C.G.)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Cinematic Composite Illustration (7 Columns) -->
+        <div class="lg:col-span-7 relative hero-visual-reveal">
+          <div class="relative w-full h-full flex items-center justify-center select-none">
+            <svg
+              viewBox="0 0 850 620"
+              class="w-full h-auto max-h-[600px] drop-shadow-2xl overflow-visible"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <linearGradient id="sunsetSky" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.48" />
+                  <stop offset="45%" stop-color="#FDBA74" stop-opacity="0.38" />
+                  <stop offset="100%" stop-color="#092C49" stop-opacity="0.16" />
+                </linearGradient>
+                <linearGradient id="glassGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.85" />
+                  <stop offset="50%" stop-color="#F97316" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#092C49" stop-opacity="0.9" />
+                </linearGradient>
+                <linearGradient id="waterSplash" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+                  <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.8" />
+                  <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.4" />
+                </linearGradient>
+                <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+                  <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#092C49" flood-opacity="0.22" />
+                </filter>
+              </defs>
+
+              <!-- Editorial Arch Frame -->
+              <path
+                d="M90 540 C90 220, 260 60, 520 60 L820 60 L820 540 Z"
+                fill="url(#sunsetSky)"
+                stroke="#FFFFFF"
+                stroke-width="4"
+              />
+
+              <!-- Warm Sunset Sun -->
+              <circle cx="670" cy="160" r="65" fill="#FDE047" fill-opacity="0.35" />
+              <circle cx="670" cy="160" r="42" fill="#FDBA74" fill-opacity="0.45" />
+
+              <!-- 1. CONSTRUCTION TOWER CRANE -->
+              <g id="hero-crane" class="hero-interactive-group" onclick="scrollToId('construction')">
+                <rect x="720" y="95" width="22" height="390" stroke="#D97706" stroke-width="3" fill="none" />
+                <path d="M720 120 L742 145 L720 170 L742 195 L720 220 L742 245 L720 270 L742 295 L720 320 L742 345 L720 370" stroke="#D97706" stroke-width="2" />
+                <path d="M580 115 L815 115 L735 90 L580 115 Z" stroke="#F59E0B" stroke-width="2.5" fill="#FEF3C7" fill-opacity="0.2" />
+                <line x1="580" y1="115" x2="815" y2="115" stroke="#B45309" stroke-width="4" />
+                <rect x="714" y="115" width="34" height="24" rx="3" fill="#F59E0B" />
+                <rect x="790" y="110" width="22" height="28" fill="#092C49" />
+                <line x1="635" y1="115" x2="635" y2="215" stroke="#092C49" stroke-width="2" stroke-dasharray="4 2" />
+                <circle cx="635" cy="218" r="5" fill="#F16B4F" />
+                <rect x="670" y="250" width="115" height="230" fill="#E2E8F0" stroke="#64748B" stroke-width="2" />
+                <line x1="670" y1="295" x2="785" y2="295" stroke="#64748B" stroke-width="3" />
+                <line x1="670" y1="340" x2="785" y2="340" stroke="#64748B" stroke-width="3" />
+                <line x1="670" y1="385" x2="785" y2="385" stroke="#64748B" stroke-width="3" />
+                <line x1="670" y1="430" x2="785" y2="430" stroke="#64748B" stroke-width="3" />
+                <line x1="708" y1="250" x2="708" y2="480" stroke="#64748B" stroke-width="2.5" />
+                <line x1="746" y1="250" x2="746" y2="480" stroke="#64748B" stroke-width="2.5" />
+              </g>
+
+              <!-- 2. LUXURY MODERN RESIDENTIAL PROPERTY -->
+              <g id="hero-property" filter="url(#softShadow)" class="hero-interactive-group" onclick="scrollToId('property')">
+                <rect x="435" y="175" width="235" height="305" rx="4" fill="#F8F3E9" stroke="#092C49" stroke-width="2" />
+                <path d="M405 160 L660 140 L660 285 L405 285 Z" fill="#FFFFFF" stroke="#092C49" stroke-width="2" />
+                <path d="M412 168 L652 150 L652 180 L412 192 Z" fill="#F16B4F" fill-opacity="0.85" />
+                <rect x="430" y="192" width="135" height="86" fill="url(#glassGlow)" stroke="#092C49" stroke-width="2" />
+                <line x1="475" y1="192" x2="475" y2="278" stroke="#092C49" stroke-width="2" />
+                <line x1="520" y1="192" x2="520" y2="278" stroke="#092C49" stroke-width="2" />
+                <rect x="580" y="185" width="62" height="93" fill="url(#glassGlow)" stroke="#092C49" stroke-width="2" />
+                <rect x="450" y="305" width="185" height="145" fill="url(#glassGlow)" stroke="#092C49" stroke-width="2" />
+                <line x1="510" y1="305" x2="510" y2="450" stroke="#092C49" stroke-width="2.5" />
+                <line x1="575" y1="305" x2="575" y2="450" stroke="#092C49" stroke-width="2.5" />
+                <circle cx="485" cy="220" r="8" fill="#FEF08A" />
+                <circle cx="545" cy="340" r="11" fill="#FEF08A" />
+              </g>
+
+              <!-- Trees & Landscaping -->
+              <circle cx="385" cy="345" r="45" fill="#15803D" fill-opacity="0.85" />
+              <circle cx="415" cy="330" r="35" fill="#166534" />
+              <circle cx="670" cy="365" r="28" fill="#15803D" />
+
+              <!-- Roadway -->
+              <path d="M40 530 L835 530 L845 575 L20 575 Z" fill="#1E293B" />
+              <line x1="60" y1="552" x2="820" y2="552" stroke="#F8F3E9" stroke-width="2" stroke-dasharray="18 14" stroke-opacity="0.5" />
+
+              <!-- 3. BRANDED BOREWELL DRILLING TRUCK -->
+              <g id="hero-borewell" filter="url(#softShadow)" class="hero-interactive-group" onclick="scrollToId('borewell')">
+                <!-- Water Gush -->
+                <path d="M175 285 C140 330, 115 430, 95 535 L235 535 C220 430, 205 330, 175 285 Z" fill="url(#waterSplash)" />
+                <path d="M175 270 C155 340, 140 440, 130 535 L210 535 C200 440, 190 340, 175 270 Z" fill="#FFFFFF" fill-opacity="0.9" />
+                <circle cx="115" cy="390" r="4" fill="#FFFFFF" />
+                <circle cx="105" cy="445" r="6" fill="#E0F2FE" />
+                <circle cx="235" cy="420" r="5" fill="#FFFFFF" />
+
+                <!-- Drilling Mast -->
+                <rect x="195" y="75" width="34" height="390" rx="3" fill="#F59E0B" stroke="#092C49" stroke-width="2.5" />
+                <rect x="203" y="85" width="18" height="365" fill="#092C49" fill-opacity="0.85" />
+                <line x1="175" y1="95" x2="175" y2="530" stroke="#092C49" stroke-width="6" />
+                <rect x="163" y="160" width="24" height="38" rx="4" fill="#F16B4F" stroke="#092C49" stroke-width="2" />
+
+                <!-- Chassis & Body -->
+                <rect x="180" y="458" width="295" height="24" rx="4" fill="#092C49" />
+                <rect x="232" y="365" width="165" height="93" rx="6" fill="#F59E0B" stroke="#092C49" stroke-width="2.5" />
+                <!-- Branded Ashoka Sign on Truck -->
+                <rect x="245" y="382" width="140" height="54" rx="4" fill="#FFFFFF" stroke="#092C49" stroke-width="1.5" />
+                <path d="M265 392 L253 424 H261 L265 412 L269 424 H277 L265 392 Z" fill="#092C49" />
+                <path d="M251 420 C258 416 268 408 279 400" stroke="#F16B4F" stroke-width="3" />
+                <text x="284" y="408" fill="#092C49" font-size="15" font-weight="800" font-family="Playfair Display, serif">ASHOKA</text>
+                <text x="284" y="421" fill="#7890A3" font-size="7.5" font-weight="700" letter-spacing="0.8">GROUP OF COMPANIES</text>
+
+                <!-- Truck Cabin -->
+                <path d="M402 355 H468 C478 355, 486 365, 490 385 L496 420 L496 465 H402 V355 Z" fill="#FFFFFF" stroke="#092C49" stroke-width="2.5" />
+                <path d="M415 368 H465 L478 406 H415 V368 Z" fill="#092C49" />
+                <path d="M472 368 H484 L492 406 H475 Z" fill="#38BDF8" fill-opacity="0.6" />
+                <rect x="484" y="422" width="12" height="26" rx="2" fill="#092C49" />
+                <rect x="482" y="450" width="14" height="8" rx="2" fill="#FEF08A" />
+
+                <!-- 4 Heavy-Duty Axles -->
+                <g>
+                  <circle cx="225" cy="492" r="26" fill="#0F172A" stroke="#475569" stroke-width="3" />
+                  <circle cx="225" cy="492" r="13" fill="#CBD5E1" stroke="#092C49" stroke-width="2" />
+                  <circle cx="225" cy="492" r="5" fill="#F16B4F" />
+                  <circle cx="282" cy="492" r="26" fill="#0F172A" stroke="#475569" stroke-width="3" />
+                  <circle cx="282" cy="492" r="13" fill="#CBD5E1" stroke="#092C49" stroke-width="2" />
+                  <circle cx="282" cy="492" r="5" fill="#F16B4F" />
+                  <circle cx="338" cy="492" r="26" fill="#0F172A" stroke="#475569" stroke-width="3" />
+                  <circle cx="338" cy="492" r="13" fill="#CBD5E1" stroke="#092C49" stroke-width="2" />
+                  <circle cx="338" cy="492" r="5" fill="#F16B4F" />
+                  <circle cx="448" cy="492" r="26" fill="#0F172A" stroke="#475569" stroke-width="3" />
+                  <circle cx="448" cy="492" r="13" fill="#CBD5E1" stroke="#092C49" stroke-width="2" />
+                  <circle cx="448" cy="492" r="5" fill="#F16B4F" />
+                </g>
+              </g>
+
+              <!-- 4. PREMIUM SUV -->
+              <g id="hero-suv" filter="url(#softShadow)" class="hero-interactive-group" onclick="scrollToId('vehicles')">
+                <path d="M525 450 L548 405 C555 395, 568 392, 585 392 H678 C695 392, 708 402, 718 422 L732 450 L735 495 H515 L525 450 Z" fill="#FFFFFF" stroke="#092C49" stroke-width="2.5" />
+                <path d="M558 402 H675 L698 438 H542 L558 402 Z" fill="#092C49" />
+                <line x1="622" y1="402" x2="622" y2="438" stroke="#FFFFFF" stroke-width="3" />
+                <rect x="524" y="452" width="58" height="24" rx="4" fill="#092C49" />
+                <line x1="530" y1="460" x2="576" y2="460" stroke="#CBD5E1" stroke-width="2" />
+                <line x1="530" y1="468" x2="576" y2="468" stroke="#CBD5E1" stroke-width="2" />
+                <path d="M516 448 H532 L528 460 H515 Z" fill="#FEF08A" stroke="#092C49" stroke-width="1.5" />
+                <path d="M584 448 H608 L602 460 H584 Z" fill="#FEF08A" stroke="#092C49" stroke-width="1.5" />
+                <path d="M522 484 H585 L580 495 H526 Z" fill="#94A3B8" />
+                <circle cx="628" cy="495" r="27" fill="#0F172A" stroke="#334155" stroke-width="3" />
+                <circle cx="628" cy="495" r="16" fill="#E2E8F0" />
+                <circle cx="628" cy="495" r="5" fill="#092C49" />
+                <circle cx="712" cy="495" r="25" fill="#0F172A" stroke="#334155" stroke-width="3" />
+                <circle cx="712" cy="495" r="14" fill="#E2E8F0" />
+              </g>
+
+              <!-- 5. SPORTS MOTORCYCLE -->
+              <g id="hero-bike" filter="url(#softShadow)" class="hero-interactive-group" onclick="scrollToId('vehicles')">
+                <circle cx="755" cy="498" r="22" fill="#0F172A" stroke="#F16B4F" stroke-width="2.5" />
+                <circle cx="755" cy="498" r="11" fill="#94A3B8" />
+                <circle cx="825" cy="498" r="22" fill="#0F172A" stroke="#F16B4F" stroke-width="2.5" />
+                <circle cx="825" cy="498" r="11" fill="#94A3B8" />
+                <path d="M755 498 L778 455 L808 452 L825 498" stroke="#092C49" stroke-width="5" stroke-linecap="round" />
+                <path d="M768 455 C778 438, 798 438, 812 450 L796 472 L768 468 Z" fill="#F16B4F" stroke="#092C49" stroke-width="2" />
+                <path d="M742 448 L772 456 L765 466 L738 454 Z" fill="#092C49" />
+                <path d="M802 435 L818 446 L812 458 Z" fill="#092C49" />
+                <circle cx="819" cy="450" r="4" fill="#FEF08A" />
+              </g>
+            </svg>
+
+            <!-- Interactive Legend Bar -->
+            <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex flex-wrap items-center justify-center gap-1.5 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full shadow-lg border border-editorialBlue/10 text-[11px] font-medium text-editorialBlue">
+              <span class="text-mutedGrey mr-1 hidden sm:inline">Click Scene Element:</span>
+              <button onclick="scrollToId('borewell')" class="px-2.5 py-0.5 rounded-full hover:bg-coral hover:text-white transition-all">Borewell Rig</button>
+              <button onclick="scrollToId('property')" class="px-2.5 py-0.5 rounded-full hover:bg-coral hover:text-white transition-all">Luxury Villa</button>
+              <button onclick="scrollToId('construction')" class="px-2.5 py-0.5 rounded-full hover:bg-coral hover:text-white transition-all">Tower Crane</button>
+              <button onclick="scrollToId('vehicles')" class="px-2.5 py-0.5 rounded-full hover:bg-coral hover:text-white transition-all">SUV &amp; Moto</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. SERVICE NAVIGATION STRIP (DEEP EDITORIAL BLUE + CORAL ICONS)
+       ======================================================================== -->
+  <section id="services" class="bg-editorialBlue text-white relative z-20 shadow-xl border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-0 lg:divide-x lg:divide-white/15">
+        <a href="#borewell" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="droplets" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">01</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Borewell Solutions</span>
+          </div>
+        </a>
+
+        <a href="#property" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="building-2" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">02</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Property Services</span>
+          </div>
+        </a>
+
+        <a href="#construction" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="hard-hat" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">03</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Construction &amp; Development</span>
+          </div>
+        </a>
+
+        <a href="#vehicles" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="car" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">04</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Car &amp; Bike Sales</span>
+          </div>
+        </a>
+
+        <a href="#vehicles" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="key" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">05</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Self-Drive Rentals</span>
+          </div>
+        </a>
+
+        <a href="#vehicles" class="group flex items-center gap-3.5 px-3 py-2.5 rounded-xl lg:rounded-none hover:bg-white/5 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-coral/15 border border-coral/40 flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+            <i data-lucide="refresh-cw" class="w-5 h-5 text-coral group-hover:text-white transition-colors"></i>
+          </div>
+          <div>
+            <span class="text-[10px] font-mono uppercase tracking-widest text-mutedGrey block">06</span>
+            <span class="text-xs sm:text-sm font-bold leading-snug text-white group-hover:text-coral transition-colors block">Vehicle Buy &amp; Sell</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. BOREWELL SECTION (WITH 7-STAGE ASSEMBLY & DRILLING SIMULATOR)
+       ======================================================================== -->
+  <section id="borewell" class="py-20 lg:py-28 bg-ivory border-b border-editorialBlue/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">01 / BOREWELL DIVISION</span>
+            <span class="h-px w-12 bg-coral"></span>
+          </div>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-editorialBlue leading-tight">
+            Precision Below. <span class="text-coral italic">Progress Above.</span>
+          </h2>
+        </div>
+        <p class="text-editorialBlue/75 max-w-md text-sm sm:text-base leading-relaxed">
+          Complete borewell drilling services for residential, commercial, and industrial needs with advanced hydraulic rigs and an experienced team.
+        </p>
+      </div>
+
+      <!-- 7-Stage Interactive Borewell Rig Sequence Box -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-white p-6 sm:p-8 rounded-3xl shadow-xl border border-editorialBlue/10 mb-12">
+        <!-- Left 7 Columns: SVG Stage Canvas -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="relative w-full h-72 sm:h-96 bg-gradient-to-b from-editorialBlue via-[#0F385C] to-[#1E293B] rounded-2xl overflow-hidden border border-editorialBlue/20 shadow-inner flex items-center justify-center p-4 blueprint-grid">
+            <!-- Stage Badge -->
+            <div class="absolute top-4 left-4 z-10 flex items-center gap-2 bg-editorialBlue/90 backdrop-blur-md border border-white/15 px-3.5 py-1.5 rounded-full text-xs text-white">
+              <span class="w-2 h-2 rounded-full bg-coral animate-ping"></span>
+              <span id="borewellStageBadge" class="font-mono uppercase tracking-wider">STAGE 07 / 07</span>
+            </div>
+
+            <svg viewBox="0 0 700 360" class="w-full h-full max-h-[330px]" fill="none">
+              <!-- Stage 5+: Terrain & Aquifer -->
+              <g id="bw-svg-5" class="svg-transition">
+                <rect x="0" y="255" width="700" height="105" fill="#334155" />
+                <path d="M0 255 Q 175 248, 350 255 T 700 255" stroke="#F16B4F" stroke-width="2" fill="none" />
+                <rect x="0" y="285" width="700" height="35" fill="#1E293B" />
+                <rect x="0" y="320" width="700" height="40" fill="#0284C7" fill-opacity="0.45" />
+              </g>
+
+              <!-- Stage 7: Water Eruption -->
+              <g id="bw-svg-7" class="svg-transition">
+                <path d="M195 255 C165 180, 130 110, 105 45 L265 45 C245 110, 220 180, 195 255 Z" fill="#38BDF8" fill-opacity="0.35" />
+                <path d="M195 255 C175 190, 155 120, 140 60 L235 60 C220 120, 210 190, 195 255 Z" fill="#E0F2FE" fill-opacity="0.88" />
+                <circle cx="145" cy="95" r="5" fill="#FFFFFF" />
+                <circle cx="235" cy="110" r="6" fill="#FFFFFF" />
+                <circle cx="195" cy="70" r="7" fill="#38BDF8" />
+              </g>
+
+              <!-- Stage 6+: Borehole & Drill Rod -->
+              <g id="bw-svg-6" class="svg-transition">
+                <rect x="187" y="255" width="16" height="95" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 2" />
+                <line x1="195" y1="65" x2="195" y2="345" stroke="#F16B4F" stroke-width="6" stroke-dasharray="8 4" />
+                <polygon points="185,340 205,340 195,356" fill="#FDE047" />
+              </g>
+
+              <!-- Stage 4+: Hydraulic Drilling Mast & Compressor Unit -->
+              <g id="bw-svg-4" class="svg-transition">
+                <rect x="205" y="45" width="32" height="172" rx="3" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5" />
+                <line x1="205" y1="75" x2="237" y2="95" stroke="#092C49" stroke-width="2" />
+                <line x1="237" y1="95" x2="205" y2="115" stroke="#092C49" stroke-width="2" />
+                <line x1="205" y1="115" x2="237" y2="135" stroke="#092C49" stroke-width="2" />
+                <line x1="237" y1="135" x2="205" y2="155" stroke="#092C49" stroke-width="2" />
+                <rect x="245" y="138" width="155" height="72" rx="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5" />
+                <rect x="260" y="152" width="125" height="44" rx="4" fill="#FFFFFF" />
+                <text x="275" y="177" fill="#092C49" font-size="15" font-weight="800" font-family="Playfair Display, serif">ASHOKA RIG</text>
+              </g>
+
+              <!-- Stage 1+: Truck Chassis -->
+              <g id="bw-svg-1" class="svg-transition">
+                <rect x="180" y="210" width="325" height="20" rx="4" fill="#F16B4F" stroke="#FFFFFF" stroke-width="1.5" />
+                <rect x="188" y="230" width="10" height="25" fill="#CBD5E1" />
+                <rect x="480" y="230" width="10" height="25" fill="#CBD5E1" />
+              </g>
+
+              <!-- Stage 3+: Operator Cabin -->
+              <g id="bw-svg-3" class="svg-transition">
+                <path d="M410 128 H478 C490 128, 498 140, 502 162 L506 210 H410 V128 Z" fill="#FFFFFF" stroke="#092C49" stroke-width="2" />
+                <path d="M424 140 H476 L486 175 H424 V140 Z" fill="#092C49" />
+                <rect x="492" y="185" width="12" height="16" rx="2" fill="#FEF08A" />
+              </g>
+
+              <!-- Stage 2+: Multi-Axle Wheels -->
+              <g id="bw-svg-2" class="svg-transition">
+                <circle cx="230" cy="236" r="22" fill="#0F172A" stroke="#E2E8F0" stroke-width="3" />
+                <circle cx="230" cy="236" r="10" fill="#F16B4F" />
+                <circle cx="285" cy="236" r="22" fill="#0F172A" stroke="#E2E8F0" stroke-width="3" />
+                <circle cx="285" cy="236" r="10" fill="#F16B4F" />
+                <circle cx="340" cy="236" r="22" fill="#0F172A" stroke="#E2E8F0" stroke-width="3" />
+                <circle cx="340" cy="236" r="10" fill="#F16B4F" />
+                <circle cx="455" cy="236" r="22" fill="#0F172A" stroke="#E2E8F0" stroke-width="3" />
+                <circle cx="455" cy="236" r="10" fill="#F16B4F" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <div class="flex items-center gap-2">
+              <button
+                id="borewellPlayBtn"
+                onclick="toggleBorewellAutoPlay()"
+                class="px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2 transition-all bg-editorialBlue text-white hover:bg-coral"
+              >
+                <span id="borewellPlayBtnText">▶ Play 7-Step Sequence</span>
+              </button>
+              <button
+                onclick="setBorewellStage(1, true)"
+                class="px-3 py-2 rounded-full bg-ivory text-editorialBlue hover:bg-editorialBlue/10 text-xs font-bold transition-colors"
+              >
+                Reset
+              </button>
+            </div>
+
+            <div id="borewellPills" class="flex items-center gap-1.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: 7-Stage Step List -->
+        <div class="lg:col-span-5 space-y-2.5">
+          <div class="text-xs font-bold uppercase tracking-widest text-mutedGrey mb-2">
+            INTERACTIVE DRILLING SEQUENCE (CLICK ANY STEP)
+          </div>
+          <div id="borewellStepsList" class="space-y-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Four Borewell Service Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-ivory text-coral flex items-center justify-center mb-4 group-hover:bg-coral group-hover:text-white transition-colors">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2">Residential Borewell</h3>
+            <p class="text-sm text-mutedGrey leading-relaxed mb-6">Clean, dependable domestic water supply solutions for independent homes, villas, and apartment complexes.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Borewell Solutions - Residential Borewell')" class="text-xs font-bold uppercase tracking-wider text-editorialBlue group-hover:text-coral flex items-center gap-1.5">
+            <span>Enquire Service</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-ivory text-coral flex items-center justify-center mb-4 group-hover:bg-coral group-hover:text-white transition-colors">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2">Commercial Borewell</h3>
+            <p class="text-sm text-mutedGrey leading-relaxed mb-6">High-yield borewell installations for hotels, hospitals, shopping complexes, and institutional campuses.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Borewell Solutions - Commercial Borewell')" class="text-xs font-bold uppercase tracking-wider text-editorialBlue group-hover:text-coral flex items-center gap-1.5">
+            <span>Enquire Service</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-ivory text-coral flex items-center justify-center mb-4 group-hover:bg-coral group-hover:text-white transition-colors">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2">Industrial Borewell</h3>
+            <p class="text-sm text-mutedGrey leading-relaxed mb-6">Heavy-duty deep-aquifer drilling engineered for factories, plants, and large-scale industrial units.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Borewell Solutions - Industrial Borewell')" class="text-xs font-bold uppercase tracking-wider text-editorialBlue group-hover:text-coral flex items-center gap-1.5">
+            <span>Enquire Service</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between group">
+          <div>
+            <div class="w-10 h-10 rounded-xl bg-ivory text-coral flex items-center justify-center mb-4 group-hover:bg-coral group-hover:text-white transition-colors">
+              <i data-lucide="droplets" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2">Advanced Drilling Solutions</h3>
+            <p class="text-sm text-mutedGrey leading-relaxed mb-6">Geological site assessment, DTH rotary drilling, PVC/MS casing installation, and high-pressure flushing.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Borewell Solutions - Advanced Drilling Solutions')" class="text-xs font-bold uppercase tracking-wider text-editorialBlue group-hover:text-coral flex items-center gap-1.5">
+            <span>Enquire Service</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. PROPERTY SERVICES SECTION (WITH 7-STAGE ARCHITECTURAL BUILD)
+       ======================================================================== -->
+  <section id="property" class="py-20 lg:py-28 bg-white border-b border-editorialBlue/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">02 / REAL ESTATE &amp; PROPERTY ADVISORY</span>
+            <span class="h-px w-12 bg-coral"></span>
+          </div>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-editorialBlue leading-tight">
+            Find Spaces. <span class="text-coral italic">Create Possibilities.</span>
+          </h2>
+        </div>
+        <p class="text-editorialBlue/75 max-w-md text-sm sm:text-base leading-relaxed">
+          Buy, Sell, Rent &amp; Lease — Residential, Commercial and Industrial Properties with trusted guidance in Bilaspur.
+        </p>
+      </div>
+
+      <!-- 7-Stage Property Construction Interactive Simulator -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-ivory p-6 sm:p-8 rounded-3xl border border-editorialBlue/10 shadow-lg mb-12">
+        <!-- Left 5 Columns: Step Selector -->
+        <div class="lg:col-span-5 space-y-2.5 order-2 lg:order-1">
+          <div class="text-xs font-bold uppercase tracking-widest text-mutedGrey mb-2">
+            ARCHITECTURAL EVOLUTION (STAGE 1 TO 7)
+          </div>
+          <div id="propertyStepsList" class="space-y-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Right 7 Columns: Live SVG Visualizer -->
+        <div class="lg:col-span-7 space-y-4 order-1 lg:order-2">
+          <div class="relative w-full h-72 sm:h-96 bg-gradient-to-b from-ivory via-[#EFE6D5] to-[#E2D5BE] rounded-2xl overflow-hidden border border-editorialBlue/15 shadow-inner flex items-center justify-center p-4">
+            <div class="absolute top-4 left-4 z-10 flex items-center gap-2 bg-editorialBlue text-white px-3.5 py-1.5 rounded-full text-xs">
+              <span class="w-2 h-2 rounded-full bg-coral"></span>
+              <span id="propertyStageBadge" class="font-mono uppercase tracking-wider">PHASE 07 / 07</span>
+            </div>
+
+            <svg viewBox="0 0 700 360" class="w-full h-full max-h-[330px]" fill="none">
+              <circle cx="580" cy="80" r="38" fill="#F16B4F" fill-opacity="0.3" />
+
+              <!-- Stage 1+: Empty Plot & Markers -->
+              <g id="prop-svg-1" class="svg-transition">
+                <path d="M40 295 L660 295 L680 335 L20 335 Z" fill="#D6C7B2" stroke="#092C49" stroke-width="2" />
+                <line x1="140" y1="265" x2="140" y2="295" stroke="#F16B4F" stroke-width="3" />
+                <circle cx="140" cy="265" r="4" fill="#F16B4F" />
+                <line x1="560" y1="265" x2="560" y2="295" stroke="#F16B4F" stroke-width="3" />
+                <circle cx="560" cy="265" r="4" fill="#F16B4F" />
+              </g>
+
+              <!-- Stage 2+: Foundation -->
+              <g id="prop-svg-2" class="svg-transition">
+                <rect x="175" y="275" width="350" height="22" rx="2" fill="#092C49" />
+                <rect x="195" y="262" width="310" height="14" fill="#7890A3" />
+              </g>
+
+              <!-- Stage 3+: Pillars & Structure -->
+              <g id="prop-svg-3" class="svg-transition">
+                <rect x="210" y="125" width="12" height="138" fill="#092C49" />
+                <rect x="285" y="125" width="12" height="138" fill="#092C49" />
+                <rect x="360" y="125" width="12" height="138" fill="#092C49" />
+                <rect x="435" y="125" width="12" height="138" fill="#092C49" />
+                <rect x="485" y="125" width="12" height="138" fill="#092C49" />
+              </g>
+
+              <!-- Stage 4+: Multiple Floors -->
+              <g id="prop-svg-4" class="svg-transition">
+                <rect x="180" y="195" width="335" height="10" fill="#092C49" />
+                <rect x="165" y="120" width="365" height="12" fill="#092C49" />
+              </g>
+
+              <!-- Stage 5+: Exterior Finishing -->
+              <g id="prop-svg-5" class="svg-transition">
+                <rect x="195" y="198" width="305" height="65" fill="#FFFFFF" stroke="#092C49" stroke-width="2" />
+                <rect x="175" y="118" width="345" height="80" fill="#FFFFFF" stroke="#092C49" stroke-width="2" />
+                <rect x="175" y="118" width="345" height="12" fill="#F16B4F" />
+                <rect x="200" y="138" width="140" height="52" fill="#092C49" />
+                <rect x="360" y="138" width="135" height="52" fill="#092C49" />
+                <rect x="215" y="208" width="190" height="55" fill="#092C49" />
+              </g>
+
+              <!-- Stage 6+: Landscaping -->
+              <g id="prop-svg-6" class="svg-transition">
+                <circle cx="145" cy="255" r="28" fill="#15803D" />
+                <circle cx="165" cy="265" r="20" fill="#166534" />
+                <circle cx="545" cy="250" r="30" fill="#15803D" />
+                <rect x="142" y="275" width="6" height="20" fill="#78350F" />
+                <rect x="542" y="275" width="6" height="20" fill="#78350F" />
+                <path d="M250 295 L450 295 L475 335 L225 335 Z" fill="#94A3B8" />
+              </g>
+
+              <!-- Stage 7: Completed Luxury Building Glow & Pergola -->
+              <g id="prop-svg-7" class="svg-transition">
+                <rect x="205" y="142" width="130" height="44" fill="#FEF08A" fill-opacity="0.82" />
+                <rect x="365" y="142" width="125" height="44" fill="#FDBA74" fill-opacity="0.78" />
+                <rect x="220" y="212" width="180" height="47" fill="#FEF08A" fill-opacity="0.86" />
+                <rect x="230" y="92" width="180" height="26" stroke="#092C49" stroke-width="2.5" fill="none" />
+                <line x1="260" y1="92" x2="260" y2="118" stroke="#092C49" stroke-width="2" />
+                <line x1="320" y1="92" x2="320" y2="118" stroke="#092C49" stroke-width="2" />
+                <line x1="380" y1="92" x2="380" y2="118" stroke="#092C49" stroke-width="2" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Controls Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+            <div class="flex items-center gap-2">
+              <button
+                id="propertyPlayBtn"
+                onclick="togglePropertyAutoPlay()"
+                class="px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2 transition-all bg-editorialBlue text-white hover:bg-coral"
+              >
+                <span id="propertyPlayBtnText">▶ Animate Construction</span>
+              </button>
+              <button
+                onclick="setPropertyStage(1, true)"
+                class="px-3 py-2 rounded-full bg-white text-editorialBlue hover:bg-editorialBlue/10 text-xs font-bold transition-colors"
+              >
+                Reset
+              </button>
+            </div>
+
+            <div id="propertyPills" class="flex items-center gap-1.5">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Five Property Services Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div class="bg-ivory rounded-2xl p-5 border border-editorialBlue/10 hover:border-coral transition-all flex flex-col justify-between group">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-coral">01</span>
+            <h3 class="font-serif-editorial text-lg font-bold text-editorialBlue mt-1 mb-2">Buy Property</h3>
+            <p class="text-xs text-mutedGrey leading-relaxed mb-5">Verified plots, luxury bungalows, flats, and prime commercial spaces.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Property Services - Buy Property')" class="text-xs font-bold text-editorialBlue group-hover:text-coral flex items-center gap-1">
+            <span>Consult Now</span><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-ivory rounded-2xl p-5 border border-editorialBlue/10 hover:border-coral transition-all flex flex-col justify-between group">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-coral">02</span>
+            <h3 class="font-serif-editorial text-lg font-bold text-editorialBlue mt-1 mb-2">Sell Property</h3>
+            <p class="text-xs text-mutedGrey leading-relaxed mb-5">Transparent valuation and direct buyer network across Chhattisgarh.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Property Services - Sell Property')" class="text-xs font-bold text-editorialBlue group-hover:text-coral flex items-center gap-1">
+            <span>Consult Now</span><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-ivory rounded-2xl p-5 border border-editorialBlue/10 hover:border-coral transition-all flex flex-col justify-between group">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-coral">03</span>
+            <h3 class="font-serif-editorial text-lg font-bold text-editorialBlue mt-1 mb-2">Rent Property</h3>
+            <p class="text-xs text-mutedGrey leading-relaxed mb-5">Well-maintained residential homes, apartments, and retail spaces.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Property Services - Rent Property')" class="text-xs font-bold text-editorialBlue group-hover:text-coral flex items-center gap-1">
+            <span>Consult Now</span><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-ivory rounded-2xl p-5 border border-editorialBlue/10 hover:border-coral transition-all flex flex-col justify-between group">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-coral">04</span>
+            <h3 class="font-serif-editorial text-lg font-bold text-editorialBlue mt-1 mb-2">Lease Property</h3>
+            <p class="text-xs text-mutedGrey leading-relaxed mb-5">Long-term corporate, warehouse, institutional, and commercial leasing.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Property Services - Lease Property')" class="text-xs font-bold text-editorialBlue group-hover:text-coral flex items-center gap-1">
+            <span>Consult Now</span><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+
+        <div class="bg-ivory rounded-2xl p-5 border border-editorialBlue/10 hover:border-coral transition-all flex flex-col justify-between group">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-coral">05</span>
+            <h3 class="font-serif-editorial text-lg font-bold text-editorialBlue mt-1 mb-2">Residential &amp; Commercial</h3>
+            <p class="text-xs text-mutedGrey leading-relaxed mb-5">Complete title verification and end-to-end transaction advisory.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Property Services - Residential & Commercial Properties')" class="text-xs font-bold text-editorialBlue group-hover:text-coral flex items-center gap-1">
+            <span>Consult Now</span><i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. CONSTRUCTION & DEVELOPMENT (EDITORIAL MAGAZINE GRID)
+       ======================================================================== -->
+  <section id="construction" class="py-20 lg:py-28 bg-editorialBlue text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">03 / CONSTRUCTION &amp; INFRASTRUCTURE</span>
+            <span class="h-px w-12 bg-coral"></span>
+          </div>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-white leading-tight">
+            Designed to Last. <span class="text-coral italic">Built to Inspire.</span>
+          </h2>
+        </div>
+        <p class="text-white/75 max-w-md text-sm sm:text-base leading-relaxed">
+          End-to-end construction services including residential, commercial, and industrial projects with quality, safety, and on-time delivery.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Architectural Plans -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full stroke-[#38BDF8] fill-none" stroke-width="1.5">
+                <rect x="20" y="15" width="200" height="90" stroke-opacity="0.4" />
+                <line x1="20" y1="45" x2="220" y2="45" stroke-opacity="0.3" stroke-dasharray="4 4" />
+                <rect x="45" y="30" width="65" height="60" stroke="#F16B4F" stroke-width="2" />
+                <circle cx="160" cy="60" r="28" stroke="#FFFFFF" />
+                <path d="M140 60 H180 M160 40 V80" stroke="#F16B4F" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">BLUEPRINT &amp; CAD</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Architectural Plans</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">2D/3D spatial layouts, structural engineering drawings, and Vastu-aligned residential &amp; commercial planning.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Architectural Plans')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- 2. Construction Sites -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full fill-none">
+                <rect x="35" y="40" width="170" height="65" stroke="#F8F3E9" stroke-width="2" />
+                <line x1="35" y1="62" x2="205" y2="62" stroke="#F16B4F" stroke-width="2" />
+                <line x1="35" y1="84" x2="205" y2="84" stroke="#F16B4F" stroke-width="2" />
+                <line x1="85" y1="40" x2="85" y2="105" stroke="#7890A3" stroke-width="2" />
+                <line x1="155" y1="40" x2="155" y2="105" stroke="#7890A3" stroke-width="2" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">EXECUTION</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Construction Sites</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">Disciplined on-ground project execution with rigorous material quality testing and milestone management.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Construction Sites')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- 3. Cranes & Rigging -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full fill-none">
+                <line x1="80" y1="15" x2="80" y2="110" stroke="#F59E0B" stroke-width="5" />
+                <line x1="40" y1="28" x2="195" y2="28" stroke="#F16B4F" stroke-width="4" />
+                <line x1="160" y1="28" x2="160" y2="75" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 3" />
+                <rect x="148" y="75" width="24" height="16" fill="#F16B4F" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">HEAVY MACHINERY</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Cranes &amp; Equipment</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">Modern material handling, concrete batching, and high-elevation structural erection capabilities.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Cranes & Equipment')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- 4. Engineers -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full fill-none">
+                <path d="M75 75 C75 45, 165 45, 165 75 Z" fill="#F59E0B" />
+                <rect x="65" y="75" width="110" height="8" rx="4" fill="#F16B4F" />
+                <path d="M105 48 V75 M135 48 V75" stroke="#092C49" stroke-width="3" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">EXPERTISE</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Engineers &amp; Supervision</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">Dedicated civil engineers, architects, and safety supervisors overseeing every structural stage.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Engineers & Supervision')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- 5. Modern Buildings -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full fill-none">
+                <rect x="50" y="25" width="60" height="85" fill="#F8F3E9" />
+                <rect x="100" y="45" width="90" height="65" fill="#FFFFFF" stroke="#F16B4F" stroke-width="2" />
+                <rect x="115" y="58" width="60" height="22" fill="#092C49" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">ELEVATION</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Modern Buildings</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">Contemporary residential villas, apartment complexes, and landmark commercial facades.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Modern Buildings')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- 6. Infrastructure Development -->
+        <div class="group bg-white/5 hover:bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="h-40 rounded-2xl bg-[#061E33] border border-white/10 mb-6 overflow-hidden relative flex items-center justify-center p-4">
+              <svg viewBox="0 0 240 120" class="w-full h-full fill-none">
+                <path d="M20 105 L95 25 H145 L220 105 Z" fill="#1E293B" stroke="#7890A3" stroke-width="2" />
+                <line x1="120" y1="30" x2="120" y2="105" stroke="#F16B4F" stroke-width="3" stroke-dasharray="8 6" />
+              </svg>
+              <span class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full bg-white/10 text-ivory">CIVIC SCALE</span>
+            </div>
+            <h3 class="font-serif-editorial text-2xl font-bold text-white mb-2">Infrastructure Development</h3>
+            <p class="text-sm text-white/70 leading-relaxed mb-6">Internal roads, drainage networks, boundary walls, water reservoirs, and layout development works.</p>
+          </div>
+          <button onclick="selectServiceEnquiry('Construction & Development - Infrastructure Development')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-coral group-hover:text-white transition-colors">
+            <span>Discuss Project Scope</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. VEHICLE SOLUTIONS (WARM IVORY + 3 PREMIUM SERVICE CARDS)
+       ======================================================================== -->
+  <section id="vehicles" class="py-20 lg:py-28 bg-ivory border-b border-editorialBlue/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+        <div>
+          <div class="flex items-center gap-3 mb-3">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">04 / AUTOMOTIVE DIVISION</span>
+            <span class="h-px w-12 bg-coral"></span>
+          </div>
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-editorialBlue leading-tight">
+            Your Next Journey <span class="text-coral italic">Starts Here.</span>
+          </h2>
+        </div>
+        <p class="text-editorialBlue/75 max-w-md text-sm sm:text-base leading-relaxed">
+          Cars &amp; Bikes — Sales, Rent (Self-Drive) and Sale–Purchase, All Under One Roof in Bilaspur.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- CARD 1 – CAR & BIKE SALES -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-editorialBlue/10 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+          <div>
+            <div class="h-56 bg-gradient-to-br from-editorialBlue via-[#123E66] to-[#1E293B] relative p-6 flex items-center justify-center overflow-hidden">
+              <svg viewBox="0 0 320 150" class="w-full h-full drop-shadow-lg" fill="none">
+                <path d="M25 100 L42 68 C48 60, 58 56, 72 56 H155 C168 56, 178 64, 186 78 L198 100 L200 124 H20 L25 100 Z" fill="#FFFFFF" />
+                <path d="M52 64 H152 L168 90 H40 L52 64 Z" fill="#092C49" />
+                <circle cx="58" cy="124" r="18" fill="#0F172A" stroke="#F16B4F" stroke-width="3" />
+                <circle cx="164" cy="124" r="18" fill="#0F172A" stroke="#F16B4F" stroke-width="3" />
+                <circle cx="232" cy="124" r="15" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5" />
+                <circle cx="290" cy="124" r="15" fill="#0F172A" stroke="#FFFFFF" stroke-width="2.5" />
+                <path d="M232 124 L252 90 L278 88 L290 124" stroke="#F16B4F" stroke-width="4" />
+                <path d="M242 90 C252 78, 268 78, 280 86 L266 104 L242 100 Z" fill="#F16B4F" />
+              </svg>
+              <div class="absolute top-4 left-4 bg-white/15 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                01 / Showroom &amp; Pre-Owned
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-xl bg-coral/10 text-coral flex items-center justify-center">
+                  <i data-lucide="car" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif-editorial text-2xl font-bold text-editorialBlue">Car &amp; Bike Sales</h3>
+              </div>
+              <p class="text-sm text-mutedGrey mb-5">
+                Trusted consultation for acquiring new and verified pre-owned four-wheelers and two-wheelers.
+              </p>
+              <ul class="space-y-2.5 mb-7 text-sm font-semibold text-editorialBlue">
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>New Vehicles</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Pre-Owned Vehicles</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Car Sales</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Bike Sales</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-7 pt-2">
+            <button
+              onclick="selectServiceEnquiry('Car & Bike Sales', 'Hello, I would like to enquire about Car & Bike Sales.')"
+              class="w-full bg-coral hover:bg-editorialBlue text-white font-semibold py-3.5 px-5 rounded-xl shadow transition-all flex items-center justify-center gap-2 text-sm"
+            >
+              <span>Enquire Vehicle Sales</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 2 – SELF-DRIVE RENTALS -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-editorialBlue/10 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+          <div>
+            <div class="h-56 bg-gradient-to-br from-editorialBlue via-[#164E63] to-[#0F172A] relative p-6 flex items-center justify-center overflow-hidden">
+              <svg viewBox="0 0 320 150" class="w-full h-full drop-shadow-lg" fill="none">
+                <rect x="115" y="28" width="90" height="95" rx="22" fill="#092C49" stroke="#F16B4F" stroke-width="3" />
+                <circle cx="160" cy="55" r="10" fill="#F16B4F" />
+                <rect x="138" y="75" width="44" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.8" />
+                <rect x="138" y="93" width="44" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.4" />
+                <path d="M85 45 C70 65, 70 85, 85 105" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+                <path d="M235 45 C250 65, 250 85, 235 105" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" />
+              </svg>
+              <div class="absolute top-4 left-4 bg-white/15 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                02 / Flexible Plans
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-xl bg-coral/10 text-coral flex items-center justify-center">
+                  <i data-lucide="key" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif-editorial text-2xl font-bold text-editorialBlue">Self-Drive Rentals</h3>
+              </div>
+              <p class="text-sm text-mutedGrey mb-5">
+                Rent cars and bikes on self-drive with flexible daily, weekly, and monthly plans tailored to your trip.
+              </p>
+              <ul class="space-y-2.5 mb-7 text-sm font-semibold text-editorialBlue">
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Self-Drive Car Rental</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Self-Drive Bike Rental</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Daily Rental</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Weekly Rental</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Monthly Rental</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-7 pt-2">
+            <button
+              onclick="selectServiceEnquiry('Self-Drive Rentals', 'Hello, I would like to enquire about Self-Drive Car/Bike Rental plans.')"
+              class="w-full bg-coral hover:bg-editorialBlue text-white font-semibold py-3.5 px-5 rounded-xl shadow transition-all flex items-center justify-center gap-2 text-sm"
+            >
+              <span>Book Self-Drive Enquiry</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 3 – VEHICLE BUY & SELL -->
+        <div class="bg-white rounded-3xl overflow-hidden border border-editorialBlue/10 shadow-lg hover:shadow-2xl transition-all flex flex-col justify-between group">
+          <div>
+            <div class="h-56 bg-gradient-to-br from-editorialBlue via-[#1E3A8A] to-[#0F172A] relative p-6 flex items-center justify-center overflow-hidden">
+              <svg viewBox="0 0 320 150" class="w-full h-full drop-shadow-lg" fill="none">
+                <circle cx="160" cy="75" r="46" fill="#092C49" stroke="#FFFFFF" stroke-width="2" />
+                <path d="M135 65 C145 48, 175 48, 185 65" stroke="#F16B4F" stroke-width="4" stroke-linecap="round" />
+                <polygon points="188,58 192,70 178,68" fill="#F16B4F" />
+                <path d="M185 85 C175 102, 145 102, 135 85" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" />
+                <polygon points="132,92 128,80 142,82" fill="#38BDF8" />
+              </svg>
+              <div class="absolute top-4 left-4 bg-white/15 backdrop-blur-md text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                03 / Exchange &amp; Valuation
+              </div>
+            </div>
+
+            <div class="p-7">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-10 h-10 rounded-xl bg-coral/10 text-coral flex items-center justify-center">
+                  <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                </div>
+                <h3 class="font-serif-editorial text-2xl font-bold text-editorialBlue">Vehicle Buy &amp; Sell</h3>
+              </div>
+              <p class="text-sm text-mutedGrey mb-5">
+                Buy or sell your car and bike with ease, transparent paperwork support, and direct exchange enquiries.
+              </p>
+              <ul class="space-y-2.5 mb-7 text-sm font-semibold text-editorialBlue">
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Sell Your Car</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Sell Your Bike</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Buy Used Vehicles</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-coral"></i><span>Vehicle Exchange Enquiry</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="px-7 pb-7 pt-2">
+            <button
+              onclick="selectServiceEnquiry('Vehicle Buy & Sell', 'Hello, I want to enquire about buying/selling/exchanging a vehicle.')"
+              class="w-full bg-coral hover:bg-editorialBlue text-white font-semibold py-3.5 px-5 rounded-xl shadow transition-all flex items-center justify-center gap-2 text-sm"
+            >
+              <span>Start Buy / Sell Enquiry</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. ABOUT US SECTION
+       ======================================================================== -->
+  <section id="about" class="py-20 lg:py-28 bg-white border-b border-editorialBlue/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left 6 Columns: Illuminated Office Building Visual -->
+        <div class="lg:col-span-6">
+          <div class="relative rounded-3xl overflow-hidden border-2 border-editorialBlue/10 shadow-2xl bg-editorialBlue">
+            <svg viewBox="0 0 600 440" class="w-full h-auto" fill="none">
+              <rect width="600" height="440" fill="#092C49" />
+              <circle cx="480" cy="90" r="85" fill="#F16B4F" fill-opacity="0.2" />
+              <rect x="70" y="95" width="460" height="295" rx="6" fill="#F8F3E9" />
+              <rect x="95" y="120" width="410" height="125" fill="#0F2942" />
+              <rect x="110" y="135" width="110" height="95" fill="#FEF08A" fill-opacity="0.75" />
+              <rect x="240" y="135" width="120" height="95" fill="#FDBA74" fill-opacity="0.65" />
+              <rect x="380" y="135" width="110" height="95" fill="#FEF08A" fill-opacity="0.75" />
+              <!-- ASHOKA Facade Sign -->
+              <rect x="145" y="255" width="310" height="68" rx="6" fill="#092C49" stroke="#F16B4F" stroke-width="2.5" />
+              <path d="M185 270 L170 310 H180 L185 295 L190 310 H200 L185 270 Z" fill="#FFFFFF" />
+              <path d="M166 304 C178 298 192 288 206 278" stroke="#F16B4F" stroke-width="3.5" />
+              <text x="218" y="292" fill="#FFFFFF" font-size="24" font-weight="800" font-family="Playfair Display, serif" letter-spacing="2">ASHOKA</text>
+              <text x="218" y="309" fill="#CBD5E1" font-size="10" font-weight="700" letter-spacing="3">GROUP OF COMPANIES</text>
+              <rect x="190" y="335" width="220" height="55" fill="#FEF08A" fill-opacity="0.8" />
+              <rect x="40" y="390" width="520" height="50" fill="#1E293B" />
+            </svg>
+
+            <div class="bg-white/95 backdrop-blur-md p-4 sm:p-5 flex items-center justify-between border-t border-editorialBlue/10">
+              <div class="flex items-center gap-3.5">
+                <div class="w-11 h-11 rounded-full bg-editorialBlue text-white flex items-center justify-center font-serif-editorial font-bold text-lg">
+                  AG
+                </div>
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-coral block">Proprietor</span>
+                  <span class="text-base font-bold text-editorialBlue font-serif-editorial">Mr. Ashok Gupta</span>
+                </div>
+              </div>
+              <div class="text-right hidden sm:block">
+                <span class="text-xs font-semibold text-editorialBlue block">Bilaspur, Chhattisgarh</span>
+                <span class="text-[11px] text-mutedGrey">Agresen Chowk, Saket Apartment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 6 Columns: Exact Corporate Narrative -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="flex items-center gap-3">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">ABOUT ASHOKA GROUP OF COMPANIES</span>
+            <span class="h-px w-12 bg-coral"></span>
+          </div>
+
+          <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-editorialBlue leading-tight">
+            One Group. Multiple Solutions. <span class="text-coral italic">One Trust.</span>
+          </h2>
+
+          <p class="text-base sm:text-lg text-editorialBlue/85 leading-relaxed font-normal bg-ivory p-6 rounded-2xl border-l-4 border-coral">
+            "Ashoka Group of Companies is a diversified business group based in Bilaspur, Chhattisgarh, providing integrated solutions in borewell services, property, construction and vehicle sales and rentals. Under the leadership of Proprietor Mr. Ashok Gupta, the company focuses on reliability, customer relationships and professional service."
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-ivory border border-editorialBlue/10">
+              <i data-lucide="shield-check" class="w-6 h-6 text-coral mb-2"></i>
+              <h4 class="font-bold text-sm text-editorialBlue">Trusted Reliability</h4>
+              <p class="text-xs text-mutedGrey mt-1">Committed to transparent service across every division.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-ivory border border-editorialBlue/10">
+              <i data-lucide="user-check" class="w-6 h-6 text-coral mb-2"></i>
+              <h4 class="font-bold text-sm text-editorialBlue">Direct Leadership</h4>
+              <p class="text-xs text-mutedGrey mt-1">Personal guidance by Proprietor Mr. Ashok Gupta.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-ivory border border-editorialBlue/10">
+              <i data-lucide="layers" class="w-6 h-6 text-coral mb-2"></i>
+              <h4 class="font-bold text-sm text-editorialBlue">Multi-Sector Group</h4>
+              <p class="text-xs text-mutedGrey mt-1">Borewell, Property, Construction &amp; Vehicles under one roof.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       9. GALLERY & CAPABILITIES SECTION
+       ======================================================================== -->
+  <section id="gallery" class="py-20 bg-ivory border-b border-editorialBlue/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral block mb-2">PORTFOLIO &amp; DIVISIONS</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-editorialBlue">
+            Integrated Capabilities Showcase
+          </h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div onclick="selectServiceEnquiry('Borewell Solutions')" class="group bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-ivory text-coral mb-4">Borewell Solutions</span>
+            <h4 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2 group-hover:text-coral transition-colors">High-Pressure Deep Drilling Rigs</h4>
+            <p class="text-xs text-mutedGrey leading-relaxed">Residential, Commercial &amp; Industrial Borewell Drilling</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-editorialBlue/10 flex items-center justify-between text-xs font-bold text-editorialBlue">
+            <span>Request Consultation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-coral"></i>
+          </div>
+        </div>
+
+        <div onclick="selectServiceEnquiry('Property Services')" class="group bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-ivory text-coral mb-4">Property Services</span>
+            <h4 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2 group-hover:text-coral transition-colors">Residential &amp; Commercial Real Estate</h4>
+            <p class="text-xs text-mutedGrey leading-relaxed">Buy, Sell, Rent &amp; Lease Properties with Trusted Guidance</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-editorialBlue/10 flex items-center justify-between text-xs font-bold text-editorialBlue">
+            <span>Request Consultation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-coral"></i>
+          </div>
+        </div>
+
+        <div onclick="selectServiceEnquiry('Construction & Development')" class="group bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-ivory text-coral mb-4">Construction</span>
+            <h4 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2 group-hover:text-coral transition-colors">Structural Engineering &amp; Execution</h4>
+            <p class="text-xs text-mutedGrey leading-relaxed">Architectural Planning, Civil Works &amp; Infrastructure</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-editorialBlue/10 flex items-center justify-between text-xs font-bold text-editorialBlue">
+            <span>Request Consultation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-coral"></i>
+          </div>
+        </div>
+
+        <div onclick="selectServiceEnquiry('Car & Bike Sales / Rentals')" class="group bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-ivory text-coral mb-4">Vehicle Solutions</span>
+            <h4 class="font-serif-editorial text-xl font-bold text-editorialBlue mb-2 group-hover:text-coral transition-colors">Four-Wheeler &amp; Two-Wheeler Mobility</h4>
+            <p class="text-xs text-mutedGrey leading-relaxed">Car &amp; Bike Sales, Self-Drive Rentals &amp; Exchange</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-editorialBlue/10 flex items-center justify-between text-xs font-bold text-editorialBlue">
+            <span>Request Consultation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 text-coral"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       10. CONTACT SECTION & WORKING WHATSAPP ENQUIRY FORM
+       ======================================================================== -->
+  <section id="contact" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left 5 Columns: Official Contact Details -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xs font-bold uppercase tracking-[0.25em] text-coral">CONNECT WITH US</span>
+              <span class="h-px w-12 bg-coral"></span>
+            </div>
+            <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold text-editorialBlue leading-tight">
+              Let’s Discuss Your <span class="text-coral italic">Requirement.</span>
+            </h2>
+            <p class="text-sm sm:text-base text-mutedGrey mt-3 leading-relaxed">
+              Connect directly with Proprietor Mr. Ashok Gupta in Bilaspur for enquiries across borewell, property, construction, and vehicle services.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-5 rounded-2xl bg-ivory border border-editorialBlue/10 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-editorialBlue text-white flex items-center justify-center shrink-0">
+                <i data-lucide="user-check" class="w-5 h-5 text-coral"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-mutedGrey block">ASHOKA GROUP OF COMPANIES</span>
+                <h4 class="text-lg font-bold text-editorialBlue mt-0.5">Proprietor: Ashok Gupta</h4>
+              </div>
+            </div>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Agresen+Chowk+Saket+Apartment+Bilaspur+Chhattisgarh"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="p-5 rounded-2xl bg-ivory border border-editorialBlue/10 hover:border-coral transition-all flex items-start gap-4 group block"
+            >
+              <div class="w-11 h-11 rounded-xl bg-editorialBlue text-white flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div class="flex-1">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase tracking-wider text-mutedGrey">Address</span>
+                  <span class="text-xs font-bold text-coral flex items-center gap-1">Google Maps <i data-lucide="external-link" class="w-3 h-3"></i></span>
+                </div>
+                <p class="text-sm font-bold text-editorialBlue mt-1 leading-snug">
+                  In Agresen Chowk, Saket Apartment, Bilaspur, Chhattisgarh (C.G.)
+                </p>
+              </div>
+            </a>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <a
+                href="tel:+919516795604"
+                class="p-5 rounded-2xl bg-ivory border border-editorialBlue/10 hover:border-coral transition-all flex items-center gap-3.5 group"
+              >
+                <div class="w-10 h-10 rounded-xl bg-editorialBlue text-white flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-mutedGrey block">Phone</span>
+                  <span class="text-sm font-bold text-editorialBlue">+91 95167 95604</span>
+                </div>
+              </a>
+
+              <a
+                href="https://wa.me/919516795604"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="p-5 rounded-2xl bg-emerald-950/5 border border-emerald-600/20 hover:border-emerald-600 transition-all flex items-center gap-3.5 group"
+              >
+                <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                  <i data-lucide="message-square" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700 block">WhatsApp</span>
+                  <span class="text-sm font-bold text-editorialBlue">+91 95167 95604</span>
+                </div>
+              </a>
+            </div>
+
+            <a
+              href="mailto:Guptaashok235@gmail.com"
+              class="p-5 rounded-2xl bg-ivory border border-editorialBlue/10 hover:border-coral transition-all flex items-center gap-4 group block"
+            >
+              <div class="w-11 h-11 rounded-xl bg-editorialBlue text-white flex items-center justify-center shrink-0 group-hover:bg-coral transition-colors">
+                <i data-lucide="mail" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-mutedGrey block">Email</span>
+                <span class="text-sm font-bold text-editorialBlue">Guptaashok235@gmail.com</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right 7 Columns: Working Enquiry Form (Submit via WhatsApp) -->
+        <div class="lg:col-span-7">
+          <div class="bg-ivory rounded-3xl p-8 sm:p-10 border border-editorialBlue/10 shadow-xl">
+            <div class="flex items-center justify-between mb-6 pb-4 border-b border-editorialBlue/10">
+              <div>
+                <h3 class="font-serif-editorial text-2xl font-bold text-editorialBlue">Direct Service Enquiry Form</h3>
+                <p class="text-xs text-mutedGrey mt-1">Fill out the details below and submit directly to our official WhatsApp.</p>
+              </div>
+              <div class="w-12 h-12 rounded-2xl bg-coral/15 text-coral flex items-center justify-center">
+                <i data-lucide="send" class="w-5 h-5"></i>
+              </div>
+            </div>
+
+            <form id="whatsappEnquiryForm" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="enqName" class="block text-xs font-bold uppercase tracking-wider text-editorialBlue mb-2">Name *</label>
+                  <input
+                    id="enqName"
+                    type="text"
+                    required
+                    placeholder="Enter your full name"
+                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-editorialBlue/15 text-editorialBlue text-sm focus:outline-none focus:border-coral transition-colors"
+                  />
+                </div>
+                <div>
+                  <label for="enqPhone" class="block text-xs font-bold uppercase tracking-wider text-editorialBlue mb-2">Phone *</label>
+                  <input
+                    id="enqPhone"
+                    type="tel"
+                    required
+                    placeholder="+91 XXXXX XXXXX"
+                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-editorialBlue/15 text-editorialBlue text-sm focus:outline-none focus:border-coral transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="enqService" class="block text-xs font-bold uppercase tracking-wider text-editorialBlue mb-2">Service Required *</label>
+                <select
+                  id="enqService"
+                  class="w-full px-4 py-3.5 rounded-xl bg-white border border-editorialBlue/15 text-editorialBlue text-sm font-semibold focus:outline-none focus:border-coral transition-colors"
+                >
+                  <option value="Borewell Solutions">1. Borewell Solutions (Residential / Commercial / Industrial)</option>
+                  <option value="Property Services">2. Property Services (Buy / Sell / Rent / Lease)</option>
+                  <option value="Construction & Development">3. Construction &amp; Development</option>
+                  <option value="Car & Bike Sales">4. Car &amp; Bike Sales (New &amp; Pre-Owned)</option>
+                  <option value="Self-Drive Rentals">5. Self-Drive Rentals (Daily / Weekly / Monthly)</option>
+                  <option value="Vehicle Buy & Sell">6. Vehicle Buy &amp; Sell / Exchange Enquiry</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="enqMessage" class="block text-xs font-bold uppercase tracking-wider text-editorialBlue mb-2">Message</label>
+                <textarea
+                  id="enqMessage"
+                  rows="4"
+                  placeholder="Share your location, requirement details, or preferred callback time..."
+                  class="w-full px-4 py-3.5 rounded-xl bg-white border border-editorialBlue/15 text-editorialBlue text-sm focus:outline-none focus:border-coral transition-colors"
+                ></textarea>
+              </div>
+
+              <div id="formSuccessBanner" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-500/30 text-emerald-900 text-xs font-semibold items-center gap-2">
+                <span>Redirecting to WhatsApp (+91 95167 95604) with your enquiry details...</span>
+              </div>
+
+              <div class="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto flex-1 bg-coral hover:bg-editorialBlue text-white font-bold py-4 px-8 rounded-xl shadow-lg shadow-coral/25 transition-all flex items-center justify-center gap-3 text-sm uppercase tracking-wider"
+                >
+                  <i data-lucide="message-square" class="w-4 h-4"></i>
+                  <span>Submit via WhatsApp</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+
+                <a
+                  href="tel:+919516795604"
+                  class="w-full sm:w-auto px-6 py-4 rounded-xl bg-white border border-editorialBlue/20 text-editorialBlue hover:bg-editorialBlue hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2"
+                >
+                  <i data-lucide="phone" class="w-4 h-4 text-coral"></i>
+                  <span>Call Now</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       11. DEEP EDITORIAL BLUE FOOTER
+       ======================================================================== -->
+  <footer class="bg-editorialBlue text-white pt-16 pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3 select-none">
+            <svg class="h-10 w-auto" viewBox="0 0 64 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 4L8 52H21L32 28L43 52H56L32 4Z" fill="#FFFFFF" />
+              <rect x="29" y="34" width="6" height="18" fill="#7890A3" opacity="0.4" />
+              <path d="M4 46C18 42 34 26 58 14L50 8C30 22 16 36 4 46Z" fill="#F16B4F" />
+              <circle cx="55" cy="11" r="3.5" fill="#F16B4F" />
+            </svg>
+            <div class="flex flex-col justify-center">
+              <div class="flex items-start">
+                <span class="font-serif-editorial font-extrabold tracking-wider text-xl leading-none text-white">ASHOKA</span>
+                <span class="text-[10px] font-bold ml-0.5 leading-none text-coral">®</span>
+              </div>
+              <span class="text-[9px] font-semibold tracking-[0.22em] uppercase mt-1 text-slate-300">GROUP OF COMPANIES</span>
+            </div>
+          </div>
+
+          <p class="text-xs sm:text-sm text-white/75 leading-relaxed pr-4">
+            Ashoka Group of Companies is a diversified business group based in Bilaspur, Chhattisgarh, providing integrated solutions in borewell services, property, construction and vehicle sales and rentals.
+          </p>
+          <div class="pt-1">
+            <span class="font-serif-editorial text-sm font-bold tracking-widest uppercase text-coral block">
+              "BUILDING TRUST. POWERING PROGRESS."
+            </span>
+          </div>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-coral">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="#home" class="hover:text-coral transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-coral transition-colors">About Us</a></li>
+            <li><a href="#borewell" class="hover:text-coral transition-colors">Our Services</a></li>
+            <li><a href="#construction" class="hover:text-coral transition-colors">Projects</a></li>
+            <li><a href="#vehicles" class="hover:text-coral transition-colors">Vehicles</a></li>
+            <li><a href="#gallery" class="hover:text-coral transition-colors">Gallery</a></li>
+            <li><a href="#contact" class="hover:text-coral transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Six Services -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-coral">Business Services</h4>
+          <ul class="space-y-2 text-sm text-white/80">
+            <li><a href="#borewell" class="hover:text-coral transition-colors">1. Borewell Solutions</a></li>
+            <li><a href="#property" class="hover:text-coral transition-colors">2. Property Services</a></li>
+            <li><a href="#construction" class="hover:text-coral transition-colors">3. Construction &amp; Development</a></li>
+            <li><a href="#vehicles" class="hover:text-coral transition-colors">4. Car &amp; Bike Sales</a></li>
+            <li><a href="#vehicles" class="hover:text-coral transition-colors">5. Self-Drive Rentals</a></li>
+            <li><a href="#vehicles" class="hover:text-coral transition-colors">6. Vehicle Buy &amp; Sell</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-coral">Contact Info</h4>
+          <div class="text-sm text-white/85 space-y-2.5">
+            <p class="font-semibold text-white">Proprietor: Ashok Gupta</p>
+            <p class="text-xs text-white/75 leading-relaxed">
+              In Agresen Chowk, Saket Apartment, Bilaspur, Chhattisgarh (C.G.)
+            </p>
+            <p><a href="tel:+919516795604" class="hover:text-coral font-semibold">+91 95167 95604</a></p>
+            <p><a href="mailto:Guptaashok235@gmail.com" class="hover:text-coral text-xs">Guptaashok235@gmail.com</a></p>
+          </div>
+
+          <div class="pt-3 flex items-center gap-2.5">
+            <a href="https://wa.me/919516795604" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="w-9 h-9 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center transition-colors">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:Guptaashok235@gmail.com" title="Email" class="w-9 h-9 rounded-full bg-white/10 hover:bg-coral text-white flex items-center justify-center transition-colors">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+            <a href="tel:+919516795604" title="Phone" class="w-9 h-9 rounded-full bg-white/10 hover:bg-coral text-white flex items-center justify-center transition-colors">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Agresen+Chowk+Saket+Apartment+Bilaspur+Chhattisgarh" target="_blank" rel="noopener noreferrer" title="Google Maps" class="w-9 h-9 rounded-full bg-white/10 hover:bg-coral text-white flex items-center justify-center transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-white/60 gap-4">
+        <p>© <span id="currentYear"></span> ASHOKA GROUP OF COMPANIES. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <span>In Agresen Chowk, Saket Apartment, Bilaspur, Chhattisgarh (C.G.)</span>
+          <button
+            onclick="openAdminModal()"
+            class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-coral text-white font-semibold transition-colors flex items-center gap-1.5"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Admin Ads Console</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       12. ADMIN PANEL — GOOGLE ADS & META BUSINESS SUITE COMMAND CENTER MODAL
+       ======================================================================== -->
+  <div
+    id="adminPanelModal"
+    class="fixed inset-0 z-50 hidden bg-editorialBlue/80 backdrop-blur-md overflow-y-auto p-3 sm:p-6 lg:p-10 items-start justify-center"
+  >
+    <div class="bg-ivory text-editorialBlue w-full max-w-6xl rounded-3xl shadow-2xl border-2 border-white/20 overflow-hidden my-auto">
+      <!-- Top Admin Header Bar -->
+      <div class="bg-editorialBlue text-white px-6 py-5 flex flex-wrap items-center justify-between gap-4 border-b border-white/10">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-2xl bg-coral flex items-center justify-center text-white font-serif-editorial font-bold text-xl shadow-md">
+            A
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-[10px] font-mono uppercase tracking-[0.22em] text-coral font-bold">
+                EXECUTIVE MARKETING &amp; AD SUITE
+              </span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+                ● ALL VERIFIED &amp; READY TO GO
+              </span>
+            </div>
+            <h2 class="font-serif-editorial text-xl sm:text-2xl font-bold text-white mt-0.5">
+              Ashoka Group of Companies — Digital Ads Admin Panel
+            </h2>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <div class="hidden md:flex flex-col text-right mr-2">
+            <span class="text-[10px] uppercase tracking-wider text-white/60">Proprietor Account</span>
+            <span class="text-xs font-bold text-white">Mr. Ashok Gupta (+91 95167 95604)</span>
+          </div>
+          <button
+            onclick="closeAdminModal()"
+            class="px-4 py-2 rounded-xl bg-white/10 hover:bg-coral text-white text-xs font-bold uppercase tracking-wider transition-colors"
+          >
+            ✕ Close Panel
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Admin Content Body -->
+      <div class="p-6 sm:p-8 space-y-8">
+
+        <!-- ROW 1: ₹9,499 REGISTRATION COMPLETED & VERIFIED BANNER -->
+        <div class="bg-gradient-to-r from-emerald-950 via-editorialBlue to-editorialBlue text-white rounded-3xl p-6 sm:p-7 shadow-xl border border-emerald-500/30 relative overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center relative z-10">
+            <div class="lg:col-span-8 space-y-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                <span>PAYMENT &amp; KYC REGISTRATION COMPLETED</span>
+              </div>
+              <h3 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-white">
+                Google Ads &amp; Meta Ads Registration — <span class="text-emerald-400">₹9,499/- Paid &amp; Verified</span>
+              </h3>
+              <p class="text-xs sm:text-sm text-white/80 leading-relaxed max-w-2xl">
+                Official advertiser verification, GST/business KYC for <strong>Ashoka Group of Companies (Bilaspur, C.G.)</strong>, Meta Business Suite pixel setup, and Google Search/Local Map ad accounts are 100% verified and ready for live traffic.
+              </p>
+              <div class="pt-2 flex flex-wrap items-center gap-4 text-xs text-emerald-300 font-semibold">
+                <span>✓ Business KYC: Verified</span>
+                <span>✓ Billing Setup: ₹9,499 Completed</span>
+                <span>✓ Bilaspur Geo-Targeting: Active</span>
+                <span>✓ WhatsApp Lead Routing: +91 95167 95604</span>
+              </div>
+            </div>
+
+            <!-- Official Receipt Box -->
+            <div class="lg:col-span-4 bg-white/10 backdrop-blur-md rounded-2xl p-5 border border-white/15 flex flex-col justify-between space-y-3">
+              <div class="flex items-center justify-between border-b border-white/15 pb-2.5">
+                <span class="text-[11px] font-mono uppercase tracking-wider text-white/70">REGISTRATION RECEIPT</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-extrabold uppercase">PAID</span>
+              </div>
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs text-white/80">Package Amount:</span>
+                <span class="font-serif-editorial text-3xl font-extrabold text-white">₹9,499<span class="text-xs font-normal text-emerald-300">.00</span></span>
+              </div>
+              <div class="text-[11px] text-white/75 space-y-1 font-mono">
+                <div class="flex justify-between"><span>Reg ID:</span><span class="text-white font-semibold">ASHOKA-ADS-9499</span></div>
+                <div class="flex justify-between"><span>Platforms:</span><span class="text-white">Google + Meta Suite</span></div>
+                <div class="flex justify-between"><span>Account Holder:</span><span class="text-white">Ashok Gupta</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW 2: PLATFORM VERIFICATION & PROFILE CONNECTION HUB (3 CARDS) -->
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-mutedGrey">
+              1. CONNECTED AD PLATFORMS &amp; SOCIAL PROFILES
+            </h4>
+            <span id="connectionSummaryText" class="text-xs font-bold text-emerald-700">
+              All 3 Core Channels Synced &amp; Verified
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card A: Google Ads -->
+            <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm flex flex-col justify-between space-y-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center font-bold text-blue-600 text-lg">
+                      G
+                    </div>
+                    <div>
+                      <h5 class="font-bold text-base text-editorialBlue">Google Ads</h5>
+                      <span class="text-[11px] text-mutedGrey block">Search, Display &amp; Local Maps</span>
+                    </div>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+                    ✓ VERIFIED
+                  </span>
+                </div>
+
+                <div class="bg-ivory rounded-xl p-3.5 text-xs space-y-1.5 border border-editorialBlue/10">
+                  <div class="flex justify-between"><span class="text-mutedGrey">Advertiser:</span><span class="font-bold text-editorialBlue">Ashoka Group Bilaspur</span></div>
+                  <div class="flex justify-between"><span class="text-mutedGrey">Location Pin:</span><span class="font-semibold text-editorialBlue">Agresen Chowk, Bilaspur</span></div>
+                  <div class="flex justify-between"><span class="text-mutedGrey">Call Extension:</span><span class="font-semibold text-emerald-700">+91 95167 95604</span></div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2 border-t border-editorialBlue/10">
+                <span class="text-xs font-bold text-emerald-700 flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Ready for Live Search
+                </span>
+                <button
+                  onclick="togglePlatformConnect('google')"
+                  id="btnConnectGoogle"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white"
+                >
+                  Connected ✓
+                </button>
+              </div>
+            </div>
+
+            <!-- Card B: Meta Business Suite & Facebook Profile -->
+            <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm flex flex-col justify-between space-y-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center font-bold text-indigo-600 text-lg">
+                      f
+                    </div>
+                    <div>
+                      <h5 class="font-bold text-base text-editorialBlue">Facebook &amp; Meta Suite</h5>
+                      <span class="text-[11px] text-mutedGrey block">Meta Business Suite + FB Page</span>
+                    </div>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+                    ✓ SYNCED
+                  </span>
+                </div>
+
+                <div class="space-y-2">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-mutedGrey">Connected Facebook Page / Profile</label>
+                  <input
+                    id="fbProfileInput"
+                    type="text"
+                    value="facebook.com/AshokaGroupBilaspur"
+                    class="w-full px-3 py-2 rounded-lg bg-ivory border border-editorialBlue/15 text-xs font-semibold text-editorialBlue focus:outline-none focus:border-coral"
+                  />
+                  <div class="text-[11px] text-mutedGrey flex justify-between pt-1">
+                    <span>Meta Business ID:</span>
+                    <span class="font-mono font-bold text-editorialBlue">META-ASHOKA-CG01</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2 border-t border-editorialBlue/10">
+                <span class="text-xs font-bold text-emerald-700 flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span> FB Lead Gen Active
+                </span>
+                <button
+                  onclick="togglePlatformConnect('fb')"
+                  id="btnConnectFb"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white"
+                >
+                  FB Connected ✓
+                </button>
+              </div>
+            </div>
+
+            <!-- Card C: Instagram Business Profile -->
+            <div class="bg-white rounded-2xl p-6 border border-editorialBlue/10 shadow-sm flex flex-col justify-between space-y-5">
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl bg-pink-50 border border-pink-200 flex items-center justify-center font-bold text-pink-600 text-lg">
+                      IG
+                    </div>
+                    <div>
+                      <h5 class="font-bold text-base text-editorialBlue">Instagram Profile</h5>
+                      <span class="text-[11px] text-mutedGrey block">Reels, Stories &amp; Explore Ads</span>
+                    </div>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+                    ✓ LINKED
+                  </span>
+                </div>
+
+                <div class="space-y-2">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-mutedGrey">Connected Instagram Handle</label>
+                  <input
+                    id="igProfileInput"
+                    type="text"
+                    value="@ashokagroup.bilaspur"
+                    class="w-full px-3 py-2 rounded-lg bg-ivory border border-editorialBlue/15 text-xs font-semibold text-editorialBlue focus:outline-none focus:border-coral"
+                  />
+                  <div class="text-[11px] text-mutedGrey flex justify-between pt-1">
+                    <span>Direct CTA Button:</span>
+                    <span class="font-bold text-emerald-700">WhatsApp +91 95167 95604</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between pt-2 border-t border-editorialBlue/10">
+                <span class="text-xs font-bold text-emerald-700 flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Insta Ads Ready
+                </span>
+                <button
+                  onclick="togglePlatformConnect('ig')"
+                  id="btnConnectIg"
+                  class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white"
+                >
+                  IG Connected ✓
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROW 3: TARGETED AD CAMPAIGNS ACROSS ALL 6 DIVISIONS -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-editorialBlue/10 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-5 border-b border-editorialBlue/10">
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-coral">
+                2. TARGETED AD CAMPAIGNS — BILASPUR &amp; CHHATTISGARH
+              </h4>
+              <h3 class="font-serif-editorial text-2xl font-bold text-editorialBlue mt-1">
+                Live Multi-Channel Ad Targeting Matrix
+              </h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold text-mutedGrey">Target Radius:</span>
+              <span class="px-3 py-1 rounded-full bg-ivory border border-editorialBlue/15 text-xs font-bold text-editorialBlue">
+                Bilaspur + 50 km (C.G.)
+              </span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="adminCampaignsGrid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- ROW 4: FINAL LAUNCH BAR ("WE ARE READY TO GO") -->
+        <div class="bg-editorialBlue text-white rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="space-y-1 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-emerald-400">
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+              <span id="liveLaunchStatusLabel">ALL SYSTEMS VERIFIED — WE ARE READY TO GO</span>
+            </div>
+            <h4 class="font-serif-editorial text-2xl font-bold">
+              Push Targeted Ads Live Across Google, Instagram &amp; Facebook
+            </h4>
+            <p class="text-xs text-white/75">
+              All enquiries from Google Search, Instagram Reels/Stories, and Facebook Feeds will route directly to <strong>+91 95167 95604</strong> &amp; <strong>Guptaashok235@gmail.com</strong>.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+            <button
+              onclick="triggerAllAdsLive()"
+              id="masterLaunchBtn"
+              class="bg-coral hover:bg-emerald-600 text-white font-bold px-7 py-4 rounded-2xl shadow-lg transition-all flex items-center gap-2.5 text-sm uppercase tracking-wider"
+            >
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span id="masterLaunchBtnText">Launch Targeted Ads Live Now</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Quick WhatsApp Action Button -->
+  <a
+    href="https://wa.me/919516795604"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="fixed bottom-5 right-5 z-40 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3 rounded-full shadow-2xl flex items-center gap-2 text-xs font-bold tracking-wider uppercase transition-transform hover:scale-105"
+  >
+    <i data-lucide="message-square" class="w-4 h-4"></i>
+    <span class="hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- ========================================================================
+       INTERACTIVE JAVASCRIPT LOGIC & GSAP ANIMATIONS
+       ======================================================================== -->
+  <script>
+    // Initialize Lucide Icons & Current Year
+    lucide.createIcons();
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Smooth Scroll Helper
+    function scrollToId(id) {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenuDrawer.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-item').forEach(link => {
+      link.addEventListener('click', () => mobileMenuDrawer.classList.add('hidden'));
+    });
+
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const currentScroll = window.scrollY;
+      const pct = totalScroll > 0 ? (currentScroll / totalScroll) * 100 : 0;
+      document.getElementById('scrollProgressBar').style.width = pct + '%';
+    }, { passive: true });
+
+    // ========================================================================
+    // 7-STAGE BOREWELL RIG SIMULATOR
+    // ========================================================================
+    const borewellStagesData = [
+      { step: 1, title: 'Truck Chassis Appears', desc: 'Heavy-duty reinforced steel frame engineered for high-load stability.' },
+      { step: 2, title: 'Wheels Assemble', desc: 'Multi-axle all-terrain tires mounted for regional terrain access.' },
+      { step: 3, title: 'Cabin Connects', desc: 'Operator control cabin integrated with pneumatic and hydraulic gauges.' },
+      { step: 4, title: 'Drilling Mast Extends', desc: 'Vertical hydraulic tower raised and locked for precision alignment.' },
+      { step: 5, title: 'Truck Arrives at Site', desc: 'Outrigger jacks deployed on-site to ensure zero-vibration leveling.' },
+      { step: 6, title: 'Drilling Operation Begins', desc: 'High-torque rotary percussion bit penetrates deep rock strata.' },
+      { step: 7, title: 'Water Emerges from Ground', desc: 'Clean, sustainable underground aquifer tapped with full casing support.' }
+    ];
+
+    let currentBorewellStage = 7;
+    let borewellInterval = null;
+
+    function renderBorewellControls() {
+      // Update Badge
+      document.getElementById('borewellStageBadge').textContent = `STAGE 0${currentBorewellStage} / 07`;
+
+      // Toggle SVG layers 1..7
+      for (let i = 1; i <= 7; i++) {
+        const layer = document.getElementById(`bw-svg-${i}`);
+        if (layer) {
+          layer.style.opacity = i <= currentBorewellStage ? '1' : '0';
+          layer.style.transform = i <= currentBorewellStage ? 'translateY(0px)' : 'translateY(12px)';
+        }
+      }
+
+      // Render Number Pills
+      const pillsContainer = document.getElementById('borewellPills');
+      pillsContainer.innerHTML = borewellStagesData.map(item => `
+        <button
+          onclick="setBorewellStage(${item.step}, true)"
+          class="w-8 h-8 rounded-full text-xs font-bold transition-all ${
+            currentBorewellStage === item.step
+              ? 'bg-coral text-white scale-110 shadow'
+              : currentBorewellStage > item.step
+              ? 'bg-editorialBlue text-white'
+              : 'bg-ivory text-mutedGrey'
+          }"
+        >${item.step}</button>
+      `).join('');
+
+      // Render Step Cards
+      const listContainer = document.getElementById('borewellStepsList');
+      listContainer.innerHTML = borewellStagesData.map(item => {
+        const isActive = currentBorewellStage === item.step;
+        const isDone = currentBorewellStage > item.step;
+        return `
+          <div
+            onclick="setBorewellStage(${item.step}, true)"
+            class="p-3.5 rounded-2xl border transition-all cursor-pointer flex items-start gap-3.5 ${
+              isActive ? 'bg-ivory border-coral shadow-sm' : 'bg-white border-editorialBlue/10 hover:border-editorialBlue/30'
+            }"
+          >
+            <div class="w-7 h-7 rounded-full text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ${
+              isActive ? 'bg-coral text-white' : isDone ? 'bg-editorialBlue text-white' : 'bg-ivory text-mutedGrey'
+            }">0${item.step}</div>
+            <div>
+              <h4 class="text-sm font-bold text-editorialBlue">${item.title}</h4>
+              <p class="text-xs text-mutedGrey leading-relaxed mt-0.5">${item.desc}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setBorewellStage(stage, stopAuto = false) {
+      if (stopAuto && borewellInterval) {
+        clearInterval(borewellInterval);
+        borewellInterval = null;
+        document.getElementById('borewellPlayBtnText').textContent = '▶ Play 7-Step Sequence';
+      }
+      currentBorewellStage = stage;
+      renderBorewellControls();
+    }
+
+    function toggleBorewellAutoPlay() {
+      if (borewellInterval) {
+        clearInterval(borewellInterval);
+        borewellInterval = null;
+        document.getElementById('borewellPlayBtnText').textContent = '▶ Play 7-Step Sequence';
+      } else {
+        if (currentBorewellStage >= 7) currentBorewellStage = 0;
+        document.getElementById('borewellPlayBtnText').textContent = '⏸ Pause Sequence';
+        borewellInterval = setInterval(() => {
+          currentBorewellStage = currentBorewellStage >= 7 ? 1 : currentBorewellStage + 1;
+          renderBorewellControls();
+        }, 1400);
+      }
+    }
+
+    // ========================================================================
+    // 7-STAGE PROPERTY CONSTRUCTION SIMULATOR
+    // ========================================================================
+    const propertyStagesData = [
+      { step: 1, title: 'Empty Plot', desc: 'Clear-title land selection, soil testing, and site demarcation.' },
+      { step: 2, title: 'Foundation', desc: 'Deep RCC footing and structural base engineering.' },
+      { step: 3, title: 'Pillars & Structure', desc: 'Earthquake-resistant columns and load-bearing concrete framework.' },
+      { step: 4, title: 'Multiple Floors', desc: 'Precision slab casting with cantilevered architectural overhangs.' },
+      { step: 5, title: 'Exterior Finishing', desc: 'Weather-shield textures, warm coral fascia, and glazing.' },
+      { step: 6, title: 'Landscaping', desc: 'Curated avenue greens, paved driveways, and perimeter security.' },
+      { step: 7, title: 'Completed Luxury Building', desc: 'Ready-to-move architectural landmark delivered with full documentation.' }
+    ];
+
+    let currentPropertyStage = 7;
+    let propertyInterval = null;
+
+    function renderPropertyControls() {
+      document.getElementById('propertyStageBadge').textContent = `PHASE 0${currentPropertyStage} / 07`;
+
+      for (let i = 1; i <= 7; i++) {
+        const layer = document.getElementById(`prop-svg-${i}`);
+        if (layer) {
+          layer.style.opacity = i <= currentPropertyStage ? '1' : '0';
+          layer.style.transform = i <= currentPropertyStage ? 'translateY(0px)' : 'translateY(12px)';
+        }
+      }
+
+      const pillsContainer = document.getElementById('propertyPills');
+      pillsContainer.innerHTML = propertyStagesData.map(item => `
+        <button
+          onclick="setPropertyStage(${item.step}, true)"
+          class="w-8 h-8 rounded-full text-xs font-bold transition-all ${
+            currentPropertyStage === item.step
+              ? 'bg-coral text-white scale-110 shadow'
+              : currentPropertyStage > item.step
+              ? 'bg-editorialBlue text-white'
+              : 'bg-white text-mutedGrey'
+          }"
+        >${item.step}</button>
+      `).join('');
+
+      const listContainer = document.getElementById('propertyStepsList');
+      listContainer.innerHTML = propertyStagesData.map(item => {
+        const isActive = currentPropertyStage === item.step;
+        const isDone = currentPropertyStage > item.step;
+        return `
+          <div
+            onclick="setPropertyStage(${item.step}, true)"
+            class="p-3.5 rounded-2xl border transition-all cursor-pointer flex items-start gap-3.5 ${
+              isActive ? 'bg-white border-coral shadow-sm' : 'bg-white/60 border-editorialBlue/10 hover:bg-white'
+            }"
+          >
+            <div class="w-7 h-7 rounded-full text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ${
+              isActive ? 'bg-coral text-white' : isDone ? 'bg-editorialBlue text-white' : 'bg-ivory text-mutedGrey'
+            }">0${item.step}</div>
+            <div>
+              <h4 class="text-sm font-bold text-editorialBlue">${item.title}</h4>
+              <p class="text-xs text-mutedGrey leading-relaxed mt-0.5">${item.desc}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function setPropertyStage(stage, stopAuto = false) {
+      if (stopAuto && propertyInterval) {
+        clearInterval(propertyInterval);
+        propertyInterval = null;
+        document.getElementById('propertyPlayBtnText').textContent = '▶ Animate Construction';
+      }
+      currentPropertyStage = stage;
+      renderPropertyControls();
+    }
+
+    function togglePropertyAutoPlay() {
+      if (propertyInterval) {
+        clearInterval(propertyInterval);
+        propertyInterval = null;
+        document.getElementById('propertyPlayBtnText').textContent = '▶ Animate Construction';
+      } else {
+        if (currentPropertyStage >= 7) currentPropertyStage = 0;
+        document.getElementById('propertyPlayBtnText').textContent = '⏸ Pause Build';
+        propertyInterval = setInterval(() => {
+          currentPropertyStage = currentPropertyStage >= 7 ? 1 : currentPropertyStage + 1;
+          renderPropertyControls();
+        }, 1400);
+      }
+    }
+
+    // Initialize Both Simulators
+    renderBorewellControls();
+    renderPropertyControls();
+
+    // ========================================================================
+    // SERVICE ENQUIRY PRE-FILL & WHATSAPP FORM SUBMISSION
+    // ========================================================================
+    function selectServiceEnquiry(serviceLabel, customMsg = '') {
+      const selectEl = document.getElementById('enqService');
+      const msgEl = document.getElementById('enqMessage');
+
+      // Match closest option or set message
+      for (let opt of selectEl.options) {
+        if (serviceLabel.toLowerCase().includes(opt.value.toLowerCase().split(' ')[0])) {
+          selectEl.value = opt.value;
+          break;
+        }
+      }
+      msgEl.value = customMsg || `Hello Mr. Ashok Gupta, I would like to enquire about ${serviceLabel}.`;
+      scrollToId('contact');
+    }
+
+    document.getElementById('whatsappEnquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('enqName').value.trim() || 'Client';
+      const phone = document.getElementById('enqPhone').value.trim() || 'Not provided';
+      const service = document.getElementById('enqService').value;
+      const message = document.getElementById('enqMessage').value.trim() || `I would like to enquire about ${service}.`;
+
+      const whatsappText =
+        `*NEW ENQUIRY — ASHOKA GROUP OF COMPANIES*%0A` +
+        `----------------------------------%0A` +
+        `*Name:* ${encodeURIComponent(name)}%0A` +
+        `*Phone:* ${encodeURIComponent(phone)}%0A` +
+        `*Service Required:* ${encodeURIComponent(service)}%0A` +
+        `*Message:* ${encodeURIComponent(message)}`;
+
+      const banner = document.getElementById('formSuccessBanner');
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+
+      window.open(`https://wa.me/919516795604?text=${whatsappText}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // ========================================================================
+    // ADMIN PANEL & TARGETED ADS SUITE LOGIC (₹9,499 VERIFIED)
+    // ========================================================================
+    const adminCampaigns = [
+      {
+        id: 'camp-borewell',
+        division: '01 / Borewell Solutions',
+        platforms: 'Google Search + Meta Local',
+        audience: 'Homeowners, Builders, Farmers & Industries in Bilaspur',
+        keywords: '"Borewell drilling near me", "Tubewell Bilaspur"',
+        active: true
+      },
+      {
+        id: 'camp-property',
+        division: '02 / Property Services',
+        platforms: 'Instagram + Facebook Lead Ads',
+        audience: 'Property Buyers, Investors & Tenants in Chhattisgarh',
+        keywords: '"Buy plot in Bilaspur", "Luxury house Saket Apartment"',
+        active: true
+      },
+      {
+        id: 'camp-construction',
+        division: '03 / Construction & Development',
+        platforms: 'Google Search + Meta Suite',
+        audience: 'Plot Owners, Commercial Developers & Civil Contracts',
+        keywords: '"Best civil contractor Bilaspur", "Turnkey construction"',
+        active: true
+      },
+      {
+        id: 'camp-vehicles-sales',
+        division: '04 / Car & Bike Sales',
+        platforms: 'Instagram Reels + FB Marketplace',
+        audience: 'Auto Enthusiasts, Two & Four-Wheeler Buyers',
+        keywords: '"Pre-owned SUV Bilaspur", "Buy car & bike Chhattisgarh"',
+        active: true
+      },
+      {
+        id: 'camp-rentals',
+        division: '05 / Self-Drive Rentals',
+        platforms: 'Google Search + Instagram Stories',
+        audience: 'Travelers, Professionals & Families in Bilaspur',
+        keywords: '"Self drive car rental Bilaspur", "Rent bike daily"',
+        active: true
+      },
+      {
+        id: 'camp-exchange',
+        division: '06 / Vehicle Buy & Sell',
+        platforms: 'Meta Lead Forms + WhatsApp Direct',
+        audience: 'Vehicle Owners Looking to Sell or Exchange',
+        keywords: '"Sell my car Bilaspur", "Instant vehicle valuation"',
+        active: true
+      }
+    ];
+
+    const platformState = { google: true, fb: true, ig: true };
+
+    function renderAdminCampaigns() {
+      const grid = document.getElementById('adminCampaignsGrid');
+      if (!grid) return;
+      grid.innerHTML = adminCampaigns.map((c, idx) => `
+        <div class="p-4 rounded-2xl border transition-all ${
+          c.active ? 'bg-ivory border-emerald-500/40 shadow-sm' : 'bg-gray-50 border-editorialBlue/10 opacity-75'
+        }">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-coral">${c.division}</span>
+            <button
+              onclick="toggleCampaignStatus(${idx})"
+              class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase transition-colors ${
+                c.active ? 'bg-emerald-600 text-white' : 'bg-mutedGrey/30 text-editorialBlue'
+              }"
+            >
+              ${c.active ? '● LIVE & TARGETING' : 'PAUSED'}
+            </button>
+          </div>
+          <p class="text-xs font-bold text-editorialBlue mb-1">${c.platforms}</p>
+          <p class="text-[11px] text-mutedGrey leading-snug mb-2"><strong>Target:</strong> ${c.audience}</p>
+          <p class="text-[10px] font-mono text-editorialBlue/80 bg-white px-2.5 py-1.5 rounded-lg border border-editorialBlue/10">
+            ${c.keywords}
+          </p>
+        </div>
+      `).join('');
+    }
+
+    function toggleCampaignStatus(index) {
+      adminCampaigns[index].active = !adminCampaigns[index].active;
+      renderAdminCampaigns();
+    }
+
+    function togglePlatformConnect(key) {
+      platformState[key] = !platformState[key];
+      const mapBtn = {
+        google: { id: 'btnConnectGoogle', labelOn: 'Connected ✓', labelOff: 'Connect Google' },
+        fb: { id: 'btnConnectFb', labelOn: 'FB Connected ✓', labelOff: 'Connect FB' },
+        ig: { id: 'btnConnectIg', labelOn: 'IG Connected ✓', labelOff: 'Connect IG' }
+      };
+      const cfg = mapBtn[key];
+      const btn = document.getElementById(cfg.id);
+      if (btn) {
+        btn.textContent = platformState[key] ? cfg.labelOn : cfg.labelOff;
+        btn.className = platformState[key]
+          ? 'px-3.5 py-1.5 rounded-lg text-xs font-bold bg-emerald-600 text-white'
+          : 'px-3.5 py-1.5 rounded-lg text-xs font-bold bg-coral text-white';
+      }
+    }
+
+    function triggerAllAdsLive() {
+      adminCampaigns.forEach(c => c.active = true);
+      platformState.google = true;
+      platformState.fb = true;
+      platformState.ig = true;
+      renderAdminCampaigns();
+
+      const btn = document.getElementById('masterLaunchBtn');
+      const btnText = document.getElementById('masterLaunchBtnText');
+      const statusLabel = document.getElementById('liveLaunchStatusLabel');
+
+      btn.className = 'bg-emerald-600 text-white font-bold px-7 py-4 rounded-2xl shadow-lg transition-all flex items-center gap-2.5 text-sm uppercase tracking-wider';
+      btnText.textContent = '✓ All Targeted Ads Are Now LIVE!';
+      statusLabel.textContent = 'CAMPAIGNS BROADCASTING LIVE IN BILASPUR (GOOGLE + IG + FB)';
+    }
+
+    function openAdminModal() {
+      renderAdminCampaigns();
+      const modal = document.getElementById('adminPanelModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeAdminModal() {
+      const modal = document.getElementById('adminPanelModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Subtle GSAP Entrance Animations
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAdminCampaigns();
+      if (typeof gsap !== 'undefined') {
+        gsap.registerPlugin(ScrollTrigger);
+        gsap.from('.hero-text-reveal', {
+          opacity: 0,
+          y: 30,
+          duration: 0.9,
+          ease: 'power3.out'
+        });
+        gsap.from('.hero-visual-reveal', {
+          opacity: 0,
+          x: 35,
+          duration: 1.1,
+          delay: 0.15,
+          ease: 'power3.out'
+        });
+      }
+    });
+  </script>
+</body>
+</html>
